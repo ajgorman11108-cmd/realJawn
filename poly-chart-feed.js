@@ -1,0 +1,14 @@
+'use strict';
+// Read-only US market observations. No order endpoints, no invented points.
+const fs=require('node:fs'),path=require('node:path');
+const finite=Number.isFinite, validPrice=x=>finite(x)&&x>=0&&x<=1;
+function create({dir=null,clock=Date.now}={}){
+ let active=null,rows=[],last=null,changes=0,reads=0,rest=0,ws=0,error='',persistError='',queue=[];
+ function activate(m){if(!m||!m.slug||!finite(m.start)||!finite(m.end)||m.end<=m.start)return false;if(active?.slug===m.slug)return true;if(active&&m.start<active.start)return false;active={slug:m.slug,start:m.start,end:m.end,target:m.target??null};rows=[];last=null;changes=reads=rest=ws=0;return true;}
+ function observe(m,q){if(!m)return false;const at=q?.bookReceived;if(!finite(at)||at<m.start||at>=m.end||!activate(m)||last&&at<last.at)return false;const values={};for(const side of ['UP','DOWN']){const b=q.books?.[side];values[side]={bid:validPrice(b?.[0])?b[0]:validPrice(q.auditBids?.[side])?q.auditBids[side]:null,ask:validPrice(b?.[1])?b[1]:null,status:q.sideBookStatus?.[side]||null};}const source=q.bookMeta?.transport==='websocket'?'websocket':'rest';const key=JSON.stringify(values);if(last&&at===last.at&&key===last.key&&source===last.source)return false;reads++;if(source==='websocket')ws++;else rest++;const changed=!last||key!==last.key;if(changed)changes++;const point={at,source,...values}; // retain repeated samples to show observation gaps
+ rows.push(point);if(rows.length>30000)rows.shift();last={...point,key};if(changed||rows.length===1){if(dir&&queue.length<50000)queue.push({slug:m.slug,...point});else if(dir)persistError='Chart archive queue full; some observations not archived';}return true;}
+ function flush(){if(!dir||!queue.length)return;const items=queue.splice(0);try{const buckets={};for(const x of items)(buckets[new Date(x.at).toISOString().slice(0,10)]||=[]).push(JSON.stringify(x));for(const [day,lines] of Object.entries(buckets))fs.appendFileSync(path.join(dir,'poly-chart-'+day+'.jsonl'),lines.join('\n')+'\n');}catch(e){persistError='Chart archive write failed: '+(e.code||'I/O error');}}
+ function view(m,events={},stream={}){const now=clock();if(m)activate(m);const markers=[];for(const x of Object.values(events)){if(!['UP','DOWN'].includes(x.side))continue;if(finite(x.at)&&validPrice(x.ask))markers.push({at:x.at,side:x.side,price:x.ask,kind:'BUY'});if(x.status==='complete'&&finite(x.completedAt)&&validPrice(x.exitBid))markers.push({at:x.completedAt,side:x.side,price:x.exitBid,kind:'SELL'});}return {market:active,points:rows,markers:markers.filter(x=>active&&x.at>=active.start&&x.at<active.end),health:{reads,changes,rest,ws,lastAt:last?.at??null,ageMs:last?Math.max(0,now-last.at):null,source:last?.source??null,error,persistError,stream},now};}
+ return {activate,observe,view,flush,error:e=>{error=e||'';}};
+}
+module.exports={create};

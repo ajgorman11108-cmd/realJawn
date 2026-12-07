@@ -1,0 +1,5 @@
+'use strict';
+const assert=require('node:assert/strict'),M=require('./model-direction-accuracy'),{VERSION}=require('./patternmodel');
+const start=1000000,end=start+900000,p=(dt,side,engine=VERSION)=>({at:start+dt,side,engine});
+const s={windows:{a:{start,end,outcome:1,initial:p(10000,1),primary12:p(179000,0),final:p(890000,1),marks:{},changes:[]},b:{start,end,outcome:0,initial:p(10000,0,'old'),primary12:p(90000,0),final:p(850000,0),changes:[]},c:{start,end,outcome:1,initial:p(10000,1,'old'),final:p(890000,1,'old')},d:{start,end,outcome:null,initial:p(10000,0),latest:p(179000,1)}}};
+const before=JSON.stringify(s),a=M.report(s);assert.equal(a.tracked,3);assert.equal(a.settled,2);assert.equal(a.summaries.initial.hits,1);assert.equal(a.summaries.initial.missed,1);assert.equal(a.summaries.entry.hits,0);assert.equal(a.summaries.entry.n,1);assert.equal(a.summaries.entry.pending,1);assert.equal(a.summaries.final.hits,1);assert.equal(a.summaries.final.missed,1);assert.equal(JSON.stringify(s),before);console.log('PASS: same-model history, correct/wrong, pending and stale/missing checkpoints; records untouched.');

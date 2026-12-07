@@ -1,0 +1,298 @@
+{
+  "data": "Binance BTCUSDT minute candles; spot close and final-minute OHLC4 proxies, not official BRTI or Polymarket settlement",
+  "start": "2025-12-06T00:00:00.000Z",
+  "endExclusive": "2026-12-06T00:00:00.000Z",
+  "trainEnd": "2026-07-13T00:00:00.000Z",
+  "validationEnd": "2026-09-24T00:00:00.000Z",
+  "coverage": {
+    "requested": 35040,
+    "availableMinutes": 525600,
+    "skippedWindows": 0,
+    "flatWindows": 0,
+    "forecasts": 70080,
+    "missingForecasts": 0,
+    "patternKeys": 598
+  },
+  "errors": {},
+  "selectedMix": {
+    "opening": 0.5,
+    "12min-left": 0.1
+  },
+  "validation": {
+    "opening": [
+      {
+        "mix": 0,
+        "n": 7008,
+        "hits": 3392,
+        "accuracy": 0.4840182648401826,
+        "brier": 0.2732865054269393
+      },
+      {
+        "mix": 0.1,
+        "n": 7008,
+        "hits": 3396,
+        "accuracy": 0.4845890410958904,
+        "brier": 0.268908540108387
+      },
+      {
+        "mix": 0.2,
+        "n": 7008,
+        "hits": 3387,
+        "accuracy": 0.4833047945205479,
+        "brier": 0.2649745857600002
+      },
+      {
+        "mix": 0.35,
+        "n": 7008,
+        "hits": 3389,
+        "accuracy": 0.4835901826484018,
+        "brier": 0.2599061748064802
+      },
+      {
+        "mix": 0.5,
+        "n": 7008,
+        "hits": 3388,
+        "accuracy": 0.4834474885844749,
+        "brier": 0.25583678853583286
+      }
+    ],
+    "12min-left": [
+      {
+        "mix": 0,
+        "n": 7008,
+        "hits": 4453,
+        "accuracy": 0.6354166666666666,
+        "brier": 0.22416510509578189
+      },
+      {
+        "mix": 0.1,
+        "n": 7008,
+        "hits": 4453,
+        "accuracy": 0.6354166666666666,
+        "brier": 0.22389052443513838
+      },
+      {
+        "mix": 0.2,
+        "n": 7008,
+        "hits": 4473,
+        "accuracy": 0.6382705479452054,
+        "brier": 0.22391834051462928
+      },
+      {
+        "mix": 0.35,
+        "n": 7008,
+        "hits": 4473,
+        "accuracy": 0.6382705479452054,
+        "brier": 0.2245270585216164
+      },
+      {
+        "mix": 0.5,
+        "n": 7008,
+        "hits": 4479,
+        "accuracy": 0.6391267123287672,
+        "brier": 0.22581616919390424
+      }
+    ]
+  },
+  "metrics": {
+    "train|opening": {
+      "beta7": {
+        "n": 21024,
+        "hits": 10037,
+        "accuracy": 0.4774067732115677,
+        "brier": 0.2744142658647911
+      },
+      "learned": {
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "brier": null
+      },
+      "momentum": {
+        "n": 21024,
+        "hits": 10331,
+        "accuracy": 0.4913907914764079,
+        "brier": 0.508609208523592
+      },
+      "alwaysUp": {
+        "n": 21024,
+        "hits": 10487,
+        "accuracy": 0.4988108828006088,
+        "brier": 0.5011891171993912
+      },
+      "alwaysDown": {
+        "n": 21024,
+        "hits": 10537,
+        "accuracy": 0.5011891171993912,
+        "brier": 0.4988108828006088
+      }
+    },
+    "validation|opening": {
+      "beta7": {
+        "n": 7008,
+        "hits": 3392,
+        "accuracy": 0.4840182648401826,
+        "brier": 0.2732865054269393
+      },
+      "learned": {
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "brier": null
+      },
+      "momentum": {
+        "n": 7008,
+        "hits": 3441,
+        "accuracy": 0.4910102739726027,
+        "brier": 0.5089897260273972
+      },
+      "alwaysUp": {
+        "n": 7008,
+        "hits": 3484,
+        "accuracy": 0.4971461187214612,
+        "brier": 0.5028538812785388
+      },
+      "alwaysDown": {
+        "n": 7008,
+        "hits": 3524,
+        "accuracy": 0.5028538812785388,
+        "brier": 0.4971461187214612
+      }
+    },
+    "test|opening": {
+      "beta7": {
+        "n": 7008,
+        "hits": 3421,
+        "accuracy": 0.4881563926940639,
+        "brier": 0.2732823783288976
+      },
+      "learned": {
+        "n": 7008,
+        "hits": 3416,
+        "accuracy": 0.4874429223744292,
+        "brier": 0.25591632500997236
+      },
+      "momentum": {
+        "n": 7008,
+        "hits": 3433,
+        "accuracy": 0.4898687214611872,
+        "brier": 0.5101312785388128
+      },
+      "alwaysUp": {
+        "n": 7008,
+        "hits": 3362,
+        "accuracy": 0.4797374429223744,
+        "brier": 0.5202625570776256
+      },
+      "alwaysDown": {
+        "n": 7008,
+        "hits": 3646,
+        "accuracy": 0.5202625570776256,
+        "brier": 0.4797374429223744
+      }
+    },
+    "train|12min-left": {
+      "beta7": {
+        "n": 21024,
+        "hits": 13220,
+        "accuracy": 0.6288051750380518,
+        "brier": 0.22649047802117414
+      },
+      "learned": {
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "brier": null
+      },
+      "momentum": {
+        "n": 21024,
+        "hits": 13993,
+        "accuracy": 0.6655726788432268,
+        "brier": 0.3344273211567732
+      },
+      "alwaysUp": {
+        "n": 21024,
+        "hits": 10487,
+        "accuracy": 0.4988108828006088,
+        "brier": 0.5011891171993912
+      },
+      "alwaysDown": {
+        "n": 21024,
+        "hits": 10537,
+        "accuracy": 0.5011891171993912,
+        "brier": 0.4988108828006088
+      }
+    },
+    "validation|12min-left": {
+      "beta7": {
+        "n": 7008,
+        "hits": 4453,
+        "accuracy": 0.6354166666666666,
+        "brier": 0.22416510509578189
+      },
+      "learned": {
+        "n": 0,
+        "hits": 0,
+        "accuracy": null,
+        "brier": null
+      },
+      "momentum": {
+        "n": 7008,
+        "hits": 4741,
+        "accuracy": 0.6765125570776256,
+        "brier": 0.3234874429223744
+      },
+      "alwaysUp": {
+        "n": 7008,
+        "hits": 3484,
+        "accuracy": 0.4971461187214612,
+        "brier": 0.5028538812785388
+      },
+      "alwaysDown": {
+        "n": 7008,
+        "hits": 3524,
+        "accuracy": 0.5028538812785388,
+        "brier": 0.4971461187214612
+      }
+    },
+    "test|12min-left": {
+      "beta7": {
+        "n": 7008,
+        "hits": 4421,
+        "accuracy": 0.6308504566210046,
+        "brier": 0.226709373917379
+      },
+      "learned": {
+        "n": 7008,
+        "hits": 4437,
+        "accuracy": 0.6331335616438356,
+        "brier": 0.2262678599768308
+      },
+      "momentum": {
+        "n": 7008,
+        "hits": 4603,
+        "accuracy": 0.6568207762557078,
+        "brier": 0.3431792237442922
+      },
+      "alwaysUp": {
+        "n": 7008,
+        "hits": 3362,
+        "accuracy": 0.4797374429223744,
+        "brier": 0.5202625570776256
+      },
+      "alwaysDown": {
+        "n": 7008,
+        "hits": 3646,
+        "accuracy": 0.5202625570776256,
+        "brier": 0.4797374429223744
+      }
+    }
+  },
+  "notes": [
+    "No synthetic trading quotes or execution claims.",
+    "Live reference tick is approximated by last completed candle close at the two checkpoints.",
+    "BETA 7 chart, context, pattern fusion and adaptive features used; live order flow and live volume evidence unavailable; learning context weights remain default.",
+    "Pattern calibration is trained only on first 60%; mixture selected on next 20% using Brier score; final 20% untouched by tuning.",
+    "No automatic activation in live bot."
+  ]
+}

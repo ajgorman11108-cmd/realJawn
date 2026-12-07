@@ -1,0 +1,15 @@
+'use strict';
+const assert=require('node:assert/strict'),L=require('./learning'),T=require('./trends');
+const now=1700000400000,sec=now/1000,k={slug:'test',start:now-300000,end:now+600000,target:60200};
+const ticks=Array.from({length:125},(_,i)=>[sec-125+i,60000,60000,60000,60000,1]);
+const trend=dir=>Object.fromEntries(['1m','5m','15m','1h','4h','1d','1w'].map(x=>[x,{change:dir*.05,asOf:now}]));
+const rows=dir=>Array.from({length:61},(_,i)=>{const p=60000+dir*60*(i-60)+70*Math.sin((i-60)*2);return[sec-(61-i)*60,p-20,p+20,p-5,p,60]});
+const data=dir=>({market:k,rows:rows(dir),ticks,fetched:now});
+const s=L.state(),up=L.forecast(data(1),trend(1),s,now),down=L.forecast(data(-1),trend(-1),s,now);
+assert.equal(up.direction,1);assert.equal(down.direction,0);assert.equal(up.preds.baseline,0);assert.equal(down.preds.baseline,0);assert.equal(up.v5.spot,down.v5.spot);assert(up.mainMean>k.target);assert(down.mainMean<k.target);
+const changed={...data(1),ticks:ticks.map(r=>[r[0],60300,60300,60300,60300,1]),rows:[...rows(1),[sec,60000,70000,60000,70000,1]]};const same=L.forecast(changed,trend(1),s,now);assert.equal(same.preds.adaptive,up.preds.adaptive);assert.equal(same.preds.baseline,1);
+const otherContext=L.forecast(data(1),trend(-1),s,now);assert(otherContext.preds.adaptive<up.preds.adaptive);const missing=trend(1);delete missing['1w'];assert.equal(L.forecast(data(1),missing,s,now).direction,null);const future=trend(1);future['1w'].asOf=now+1;assert.equal(L.forecast(data(1),future,s,now).direction,null);const stale=trend(1);stale['1m'].asOf=now-200000;assert.equal(L.forecast(data(1),stale,s,now).direction,null);
+const a={slug:'record',start:now,end:now+900000,target:60200};assert(L.observe(s,a,up,now+1000));assert(L.observe(s,a,up,now+120000));assert(L.observe(s,a,down,now+130000));assert.equal(s.windows.record.marks[120000].side,1);assert.equal(s.windows.record.changes.length,1);assert(!L.resolve(s,a.slug,0,a.end-1));assert(L.resolve(s,a.slug,0,a.end));assert(!L.resolve(s,a.slug,0,a.end+1));assert.equal(s.learned,1);assert.equal(L.summary(s,120000).wrong,1);assert(L.weights(s).chart>L.weights(s).context);assert.equal(L.summary(s,300000).missed,1);
+const b={...a,slug:'late'};L.observe(s,b,up,now+800000);L.resolve(s,b.slug,1,b.end);assert.equal(L.summary(s,'initial').n,1);assert.equal(L.summary(s,120000).n,1);assert.equal(s.learned,1);
+const rr=[[sec-120,99,101,100,100,1],[sec-60,99,102,100,101,1],[sec,99,1000,101,999,1]];assert.equal(T.read(rr,60,1,now).side,'UP');assert.equal(T.valid(rr,60,now).length,2);
+console.log('PASS: opposite predictions at same price $200 below target; live-tick and unfinished-candle invariance; context influence; missing/future/stale context rejected; immutable checkpoints, flips, settlement timing, duplicates, learning, missed checkpoints.');

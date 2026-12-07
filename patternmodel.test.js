@@ -1,0 +1,11 @@
+'use strict';
+const assert=require('node:assert/strict'),PM=require('./patternmodel-v32'),P=require('./patterns'),L=require('./learning');
+const now=1700000040000,sec=now/1000;
+const rows=Array.from({length:60},(_,i)=>{const o=60000+i*10;return [sec+(i-60)*60,o-3,o+13,o,o+10,10];});
+const bearish=rows.map(r=>[r[0],120000-r[2],120000-r[1],120000-r[3],120000-r[4],r[5]]);
+const base={preds:{adaptive:.51,chart:.51,context:.51,v5:.51,baseline:1},direction:1,mainMean:60000};
+const up=PM.apply(base,P.scan(rows,now),now),down=PM.apply(base,P.scan(bearish,now),now);
+assert.equal(up.direction,1);assert.equal(down.direction,0);assert.equal(down.patternInfluence,.55);assert.equal(down.preds.legacyAdaptive,.51);assert.equal(base.preds.adaptive,.51);assert.equal(PM.apply(base,{frames:[]},now).preds.adaptive,.51);assert.equal(PM.apply(base,P.scan(rows,now),now+3600000).patternInfluence,0);
+const conflict={frames:[{tf:'1m',asOf:now,patterns:[{name:'Bullish engulfing',side:1},{name:'Bearish engulfing',side:0},{name:'Doji',side:null}]}]};assert.equal(PM.evidence(conflict,now).score,.5);
+const k={slug:'new',start:now-180000,end:now+720000,target:60000};const st=P.state(),hist=L.state();P.observe(st,k,P.scan(bearish,now),now,down);L.observe(hist,k,down,now);assert.equal(hist.windows.new.initial.engine,PM.VERSION);assert.equal(hist.windows.new.initial.side,0);assert.equal(st.windows.new.entry.forecast.engine,PM.VERSION);P.resolve(st,k.slug,0,k.end);const a=PM.comparison(st);assert.equal(a.paired,1);assert.equal(a.models[0].correct,1);assert.equal(a.models[1].correct,0);assert.equal(a.models[2].correct,0);assert.equal(a.models[3].correct,0);
+console.log('PASS: real bullish/bearish detector output changes main forecast; original comparator unchanged; neutral/conflicting/stale patterns handled; stored active forecast and fair paired score.');

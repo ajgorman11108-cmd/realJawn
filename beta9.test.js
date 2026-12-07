@@ -1,0 +1,13 @@
+'use strict';
+const A=require('node:assert/strict'),S=require('./scalp'),E=require('./entry-audit'),SA=require('./scalp-audit'),P=require('./polymarket');
+const t=1800000000000;
+for(const side of ['UP','DOWN']){
+ const m={slug:side,start:t,end:t+900000},s=S.state(),sign=side==='UP'?1:-1;
+ const f={patternEvidence:{score:.5+.2*sign},indicatorEvidence:{score:.5+.2*sign},chart:{structure:sign}};
+ function step(ms,bid,ask=bid+.01,opts={},forecast=f){const now=t+ms,sec=Math.floor(now/1000)-1;const d={market:m,bookReceived:now,ticks:[30,10,0].map(n=>[sec-n,0,0,0,60000+sign*(30-n),1]),books:{[side]:[bid,ask]}};S.observe(s,d,forecast,now,{classic:true,patient:true,strictEntry:true,activeForecast:forecast,sellReview:()=>({pattern:.5+.2*sign,indicator:.5+.2*sign,names:[]}),...opts});E.observe(s.windows[side],d,now);}
+ step(1000,.19,.20,{}, {patternEvidence:{score:.5-.2*sign},indicatorEvidence:{score:.5-.2*sign},chart:{structure:-sign}});A.equal(Object.keys(s.windows[side]?.events||{}).length,0);
+ step(5000,.19,.20);A.equal(Object.keys(s.windows[side].events).length,0);step(6000,.19,.20);A.equal(Object.keys(s.windows[side].events).length,0);step(9000,.19,.20);const x=s.windows[side].events[side];A.equal(x.monitor,'v1-beta9-patient');A.equal(x.status,'pending');
+ step(13000,.31,.32,{exitsOnly:true});step(17000,.27,.28,{exitsOnly:true});A.equal(x.status,'pending');step(21000,.21,.22,{exitsOnly:true});A.equal(x.status,'complete');A.match(x.exitReason,/profit giveback/);step(25000,.70,.71,{exitsOnly:true});E.observe(s.windows[side],null,m.end);A.equal(E.score(x),'hit');A.equal(x.entryAudit.peak.bid,.70);A.equal(x.exitBid,.21);A.equal(S.summary(s).find(x=>x.kind.startsWith('1.0 BETA 9')).n,1);
+}
+const raw={marketData:{marketSlug:'x',state:'MARKET_STATE_OPEN',bids:[],offers:[{qty:4,px:{value:'0.99'}}]}};A.deepEqual(P.bookStatus(raw,'x'),{UP:'no executable bid',DOWN:'bid observed'});A.equal(P.bookStatus(raw,'wrong'),null);
+const w={end:t+900000,events:{UP:{at:t,ask:.2,bid:.19,last:t,side:'UP',status:'pending',contracts:100,cost:20}}};E.observe(w,{bookReceived:t,books:{UP:[.19,.2]}},t);E.observe(w,{bookReceived:t+1000,sideBookStatus:{UP:'no executable bid'}},t+1000);A.equal(w.events.UP.entryAudit.noBidObservations,1);E.observe(w,null,w.end);A.equal(E.score(w.events.UP),'unknown');w.events.UP.status='incomplete';SA.settle(w,0,w.end);A.equal(w.events.UP.settlementAudit.payout,0);A.equal(w.events.UP.exitBid,undefined);console.log('PASS: patient confirmation, protective giveback despite supportive trend, retained peak, empty book distinct from missing observation and settlement not fabricated.');

@@ -1,0 +1,7 @@
+'use strict';
+const A=require('node:assert/strict'),S=require('./scalp'),R=require('./scalp-reliability');
+const t=1800000000000,m={slug:'test',start:t,end:t+900000},f={patternEvidence:{score:.49},indicatorEvidence:{score:.75},chart:{structure:.7}},state=S.state();
+function data(ms,bid=.29,ask=.30,age=0){const now=t+ms,sec=Math.floor(now/1000)-1;return {market:m,bookReceived:now,bookMeta:{transport:'rest',elapsedMs:100,cacheAgeSec:age},books:{UP:[bid,ask]},executionDepth:{UP:{bids:[[bid,200]],asks:[[ask,200]]}},ticks:[[sec-30,0,0,0,60010,1],[sec-10,0,0,0,59995,1],[sec,0,0,0,60000,1]]};}
+const d=data(1000);A.equal(S.strictEntry(d,f,'UP',t+1000).kind,undefined);A.equal(S.balancedEntry(d,f,'UP',t+1000).kind,'BUY');A.equal(S.balancedEntry(data(1000,.29,.30,8),f,'UP',t+1000).kind,undefined);A.match(S.balancedEntry(d,{...f,patternEvidence:{score:.20}},'UP',t+1000).reason,/opposing/);
+function step(ms,bid=.29,ask=.30,age=0){S.observe(state,data(ms,bid,ask,age),f,t+ms,{classic:true,patient:true,reliable:true,balanced:true,strictEntry:true,activeForecast:f});}
+step(1000);step(15000);A.equal(Object.keys(state.windows.test.events).length,0);step(26000,.30,.31);const x=state.windows.test.events.UP;A.equal(x.monitor,R.BALANCED);A.equal(x.reliability.confirmationMs,25000);A.equal(S.summary(state).find(a=>a.kind.startsWith('1.0 BETA 12.2')).pending,1);A.equal(S.summary(state).find(a=>a.kind.startsWith('1.0 BETA 10')).pending,0);console.log('PASS BETA 12.2 balanced cohort, reversal evidence, strict comparison, cached quote rejection and independent confirmation.');

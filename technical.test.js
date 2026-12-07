@@ -1,0 +1,13 @@
+'use strict';
+const assert=require('node:assert/strict'),P=require('./patterns'),PM=require('./patternmodel'),Old=require('./patterns-v32'),L=require('./learning');
+const now=1700000040000,sec=now/1000;
+const rows=Array.from({length:120},(_,i)=>{const o=60000+i*10+Math.sin(i)*2;return [sec+(i-120)*60,o-3,o+13,o,o+10,10];});
+const bear=rows.map(r=>[r[0],120000-r[2],120000-r[1],120000-r[3],120000-r[4],r[5]]);
+const base={preds:{adaptive:.51,chart:.51,context:.51,v5:.51,baseline:1},direction:1,mainMean:60000};
+const up=P.scan(rows,now),dn=P.scan(bear,now);
+for(const name of ['EMA 9/21','SMA 5/20','MACD histogram','RSI 14','Stochastic %K / Williams %R','Directional movement +DI/-DI','Bollinger Bands','CCI 20','Keltner channel'])assert(up.frames[0].indicators.some(i=>i.name===name),name);
+const only={frames:dn.frames.map(f=>({...f,patterns:[]}))};const x=PM.apply(base,only,now);assert.equal(x.direction,0);assert.equal(x.patternInfluence,0);assert(x.technicalInfluence>0);assert.equal(PM.apply(base,{frames:up.frames.map(f=>({...f,patterns:[]}))},now).direction,1);
+const f=PM.apply(base,dn,now,Old.scan(bear,now));assert.equal(f.direction,0);assert.equal(f.patternInfluence,.4);assert.equal(f.technicalInfluence,.25);assert.equal(f.preds.legacyAdaptive,.51);assert.equal(f.preds.v32,require('./patternmodel-v32').apply(base,Old.scan(bear,now),now).preds.adaptive);assert.equal(PM.apply(base,dn,now+3600000).preds.adaptive,.51);assert.equal(PM.apply(base,{frames:[]},now).preds.adaptive,.51);
+assert.deepEqual(P.scan([...rows,[sec,1,999999,2,3,1]],now),up);
+const k={slug:'new',start:now-180000,end:now+720000,target:60000};const st=P.state(),hist=L.state();P.observe(st,k,dn,now,f);L.observe(hist,k,f,now);assert.equal(hist.windows.new.initial.engine,PM.VERSION);P.resolve(st,k.slug,0,k.end);assert.equal(PM.comparison(st).paired,1);assert.equal(PM.comparison(st).models[0].correct,1);
+console.log('PASS: active technical-only evidence can reverse base call; fixed full blend, stale fallback, closed-candle isolation and distinct prospective comparison.');

@@ -1,0 +1,12 @@
+{
+  "name": "money-makers-cloud",
+  "version": "1.0.0-beta.12.5",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node cloud-start.cjs",
+    "test": "node test.js && node live-display.test.js && node patterns.test.js && node patternmodel.test.js && node technical.test.js && node scalp.test.js && node candle-signals.test.js && node confluence.test.js && node scalp-repeat.test.js && node end-research.test.js && node scalp-risk.test.js && node model-direction-accuracy.test.js && node scalp-audit.test.js && node scalp-hold.test.js && node fusion47.test.js && node scalp-confirmed.test.js && node settlement-reference.test.js && node classic48.test.js && node post-exit.test.js && node entry-audit.test.js && node swing-forecast.test.js && node beta.test.js && node beta5.test.js && node sell-review.test.js && node beta9.test.js && node beta10.test.js && node beta11.test.js && node poly-site.test.js && node beta12-2.test.js && node classic-time.test.js"
+  }
+}

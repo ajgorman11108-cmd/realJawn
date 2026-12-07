@@ -1,0 +1,3000 @@
+{
+  "source": "Binance BTCUSDT minute candles; spot close and final-minute OHLC4 proxies, not official BRTI or Polymarket settlement",
+  "trainedThrough": "2026-07-13T00:00:00.000Z",
+  "selectedMix": {
+    "opening": 0.5,
+    "12min-left": 0.1
+  },
+  "stats": {
+    "opening|1m|bearish engulfing|0": {
+      "n": 1828,
+      "up": 933,
+      "hits": 895
+    },
+    "opening|1m|tweezer top|0": {
+      "n": 1972,
+      "up": 988,
+      "hits": 984
+    },
+    "opening|1m|bearish marubozu|0": {
+      "n": 2489,
+      "up": 1250,
+      "hits": 1239
+    },
+    "opening|1m|bearish belt hold|0": {
+      "n": 1094,
+      "up": 544,
+      "hits": 550
+    },
+    "opening|1m|higher highs / higher lows|1": {
+      "n": 5269,
+      "up": 2525,
+      "hits": 2525
+    },
+    "opening|5m|higher highs / higher lows|1": {
+      "n": 5288,
+      "up": 2467,
+      "hits": 2467
+    },
+    "opening|5m|upper liquidity sweep / fakeout|0": {
+      "n": 503,
+      "up": 220,
+      "hits": 283
+    },
+    "12min-left|1m|three black crows|0": {
+      "n": 526,
+      "up": 88,
+      "hits": 438
+    },
+    "12min-left|1m|support breakdown|0": {
+      "n": 2031,
+      "up": 499,
+      "hits": 1532
+    },
+    "12min-left|5m|higher highs / higher lows|1": {
+      "n": 5288,
+      "up": 2467,
+      "hits": 2467
+    },
+    "12min-left|5m|upper liquidity sweep / fakeout|0": {
+      "n": 503,
+      "up": 220,
+      "hits": 283
+    },
+    "opening|1m|lower highs / lower lows|0": {
+      "n": 5266,
+      "up": 2729,
+      "hits": 2537
+    },
+    "opening|1m|three outside up|1": {
+      "n": 369,
+      "up": 199,
+      "hits": 199
+    },
+    "opening|5m|support breakdown|0": {
+      "n": 1125,
+      "up": 643,
+      "hits": 482
+    },
+    "opening|5m|rectangle downside breakout|0": {
+      "n": 523,
+      "up": 294,
+      "hits": 229
+    },
+    "opening|5m|bearish change of character|0": {
+      "n": 217,
+      "up": 123,
+      "hits": 94
+    },
+    "opening|5m|double top|0": {
+      "n": 348,
+      "up": 192,
+      "hits": 156
+    },
+    "opening|15m|bearish engulfing|0": {
+      "n": 2027,
+      "up": 1081,
+      "hits": 946
+    },
+    "opening|15m|engulfing bar|0": {
+      "n": 110,
+      "up": 52,
+      "hits": 58
+    },
+    "12min-left|1m|hammer|1": {
+      "n": 747,
+      "up": 304,
+      "hits": 304
+    },
+    "12min-left|5m|support breakdown|0": {
+      "n": 1125,
+      "up": 643,
+      "hits": 482
+    },
+    "12min-left|5m|rectangle downside breakout|0": {
+      "n": 523,
+      "up": 294,
+      "hits": 229
+    },
+    "12min-left|5m|bearish change of character|0": {
+      "n": 217,
+      "up": 123,
+      "hits": 94
+    },
+    "12min-left|5m|double top|0": {
+      "n": 348,
+      "up": 192,
+      "hits": 156
+    },
+    "12min-left|15m|bearish engulfing|0": {
+      "n": 2027,
+      "up": 1081,
+      "hits": 946
+    },
+    "12min-left|15m|engulfing bar|0": {
+      "n": 110,
+      "up": 52,
+      "hits": 58
+    },
+    "opening|1m|three white soldiers|1": {
+      "n": 478,
+      "up": 218,
+      "hits": 218
+    },
+    "opening|1m|resistance breakout|1": {
+      "n": 1428,
+      "up": 666,
+      "hits": 666
+    },
+    "opening|1m|bullish break of structure|1": {
+      "n": 574,
+      "up": 263,
+      "hits": 263
+    },
+    "opening|5m|lower highs / lower lows|0": {
+      "n": 5448,
+      "up": 2939,
+      "hits": 2509
+    },
+    "12min-left|1m|tweezer top|0": {
+      "n": 1827,
+      "up": 1005,
+      "hits": 822
+    },
+    "12min-left|1m|bearish marubozu|0": {
+      "n": 2594,
+      "up": 926,
+      "hits": 1668
+    },
+    "12min-left|1m|bearish belt hold|0": {
+      "n": 1188,
+      "up": 565,
+      "hits": 623
+    },
+    "12min-left|1m|dark cloud cover|0": {
+      "n": 579,
+      "up": 323,
+      "hits": 256
+    },
+    "12min-left|1m|higher highs / higher lows|1": {
+      "n": 5378,
+      "up": 3260,
+      "hits": 3260
+    },
+    "12min-left|1m|pipe top|0": {
+      "n": 254,
+      "up": 144,
+      "hits": 110
+    },
+    "12min-left|5m|lower highs / lower lows|0": {
+      "n": 5448,
+      "up": 2939,
+      "hits": 2509
+    },
+    "opening|5m|hanging man|0": {
+      "n": 1112,
+      "up": 519,
+      "hits": 593
+    },
+    "opening|5m|tweezer top|0": {
+      "n": 1961,
+      "up": 940,
+      "hits": 1021
+    },
+    "opening|5m|bearish harami|0": {
+      "n": 693,
+      "up": 310,
+      "hits": 383
+    },
+    "opening|15m|morning star|1": {
+      "n": 568,
+      "up": 269,
+      "hits": 269
+    },
+    "opening|15m|higher highs / higher lows|1": {
+      "n": 5175,
+      "up": 2365,
+      "hits": 2365
+    },
+    "opening|15m|rectangle upside breakout|1": {
+      "n": 588,
+      "up": 239,
+      "hits": 239
+    },
+    "opening|15m|bullish break of structure|1": {
+      "n": 644,
+      "up": 264,
+      "hits": 264
+    },
+    "opening|15m|ascending triangle · upside break|1": {
+      "n": 66,
+      "up": 26,
+      "hits": 26
+    },
+    "opening|15m|inside bar confirmed breakout|1": {
+      "n": 384,
+      "up": 173,
+      "hits": 173
+    },
+    "12min-left|1m|bullish engulfing|1": {
+      "n": 1776,
+      "up": 1041,
+      "hits": 1041
+    },
+    "12min-left|1m|morning star|1": {
+      "n": 732,
+      "up": 349,
+      "hits": 349
+    },
+    "12min-left|1m|bullish marubozu|1": {
+      "n": 2706,
+      "up": 1740,
+      "hits": 1740
+    },
+    "12min-left|1m|bullish pennant (price-only)|1": {
+      "n": 13,
+      "up": 7,
+      "hits": 7
+    },
+    "12min-left|5m|hanging man|0": {
+      "n": 1112,
+      "up": 519,
+      "hits": 593
+    },
+    "12min-left|5m|tweezer top|0": {
+      "n": 1961,
+      "up": 940,
+      "hits": 1021
+    },
+    "12min-left|5m|bearish harami|0": {
+      "n": 693,
+      "up": 310,
+      "hits": 383
+    },
+    "12min-left|15m|morning star|1": {
+      "n": 568,
+      "up": 269,
+      "hits": 269
+    },
+    "12min-left|15m|higher highs / higher lows|1": {
+      "n": 5175,
+      "up": 2365,
+      "hits": 2365
+    },
+    "12min-left|15m|rectangle upside breakout|1": {
+      "n": 588,
+      "up": 239,
+      "hits": 239
+    },
+    "12min-left|15m|bullish break of structure|1": {
+      "n": 644,
+      "up": 264,
+      "hits": 264
+    },
+    "12min-left|15m|ascending triangle · upside break|1": {
+      "n": 66,
+      "up": 26,
+      "hits": 26
+    },
+    "12min-left|15m|inside bar confirmed breakout|1": {
+      "n": 384,
+      "up": 173,
+      "hits": 173
+    },
+    "opening|5m|morning star|1": {
+      "n": 588,
+      "up": 266,
+      "hits": 266
+    },
+    "opening|15m|hanging man|0": {
+      "n": 904,
+      "up": 419,
+      "hits": 485
+    },
+    "opening|15m|tweezer top|0": {
+      "n": 1971,
+      "up": 984,
+      "hits": 987
+    },
+    "12min-left|1m|tweezer bottom|1": {
+      "n": 1811,
+      "up": 797,
+      "hits": 797
+    },
+    "12min-left|1m|bullish belt hold|1": {
+      "n": 1217,
+      "up": 623,
+      "hits": 623
+    },
+    "12min-left|1m|bullish harami|1": {
+      "n": 753,
+      "up": 251,
+      "hits": 251
+    },
+    "12min-left|1m|pipe bottom|1": {
+      "n": 255,
+      "up": 105,
+      "hits": 105
+    },
+    "12min-left|5m|morning star|1": {
+      "n": 588,
+      "up": 266,
+      "hits": 266
+    },
+    "12min-left|15m|hanging man|0": {
+      "n": 904,
+      "up": 419,
+      "hits": 485
+    },
+    "12min-left|15m|tweezer top|0": {
+      "n": 1971,
+      "up": 984,
+      "hits": 987
+    },
+    "opening|1m|hanging man|0": {
+      "n": 648,
+      "up": 318,
+      "hits": 330
+    },
+    "opening|15m|measured move ab=cd · exhaustion|0": {
+      "n": 582,
+      "up": 285,
+      "hits": 297
+    },
+    "12min-left|1m|bearish harami|0": {
+      "n": 692,
+      "up": 465,
+      "hits": 227
+    },
+    "12min-left|15m|measured move ab=cd · exhaustion|0": {
+      "n": 582,
+      "up": 285,
+      "hits": 297
+    },
+    "opening|15m|bullish engulfing|1": {
+      "n": 2003,
+      "up": 948,
+      "hits": 948
+    },
+    "opening|15m|double bottom|1": {
+      "n": 352,
+      "up": 153,
+      "hits": 153
+    },
+    "opening|15m|triple bottom|1": {
+      "n": 95,
+      "up": 40,
+      "hits": 40
+    },
+    "12min-left|1m|bearish engulfing|0": {
+      "n": 1833,
+      "up": 771,
+      "hits": 1062
+    },
+    "12min-left|15m|bullish engulfing|1": {
+      "n": 2003,
+      "up": 948,
+      "hits": 948
+    },
+    "12min-left|15m|double bottom|1": {
+      "n": 352,
+      "up": 153,
+      "hits": 153
+    },
+    "12min-left|15m|triple bottom|1": {
+      "n": 95,
+      "up": 40,
+      "hits": 40
+    },
+    "opening|1m|bullish marubozu|1": {
+      "n": 2467,
+      "up": 1198,
+      "hits": 1198
+    },
+    "opening|1m|bullish belt hold|1": {
+      "n": 1084,
+      "up": 556,
+      "hits": 556
+    },
+    "opening|1m|falling wedge · upside break|1": {
+      "n": 140,
+      "up": 72,
+      "hits": 72
+    },
+    "opening|5m|triple top|0": {
+      "n": 87,
+      "up": 52,
+      "hits": 35
+    },
+    "opening|15m|bearish belt hold|0": {
+      "n": 506,
+      "up": 278,
+      "hits": 228
+    },
+    "12min-left|1m|three outside up|1": {
+      "n": 334,
+      "up": 220,
+      "hits": 220
+    },
+    "12min-left|5m|triple top|0": {
+      "n": 87,
+      "up": 52,
+      "hits": 35
+    },
+    "12min-left|15m|bearish belt hold|0": {
+      "n": 506,
+      "up": 278,
+      "hits": 228
+    },
+    "opening|5m|piercing line|1": {
+      "n": 601,
+      "up": 327,
+      "hits": 327
+    },
+    "12min-left|5m|piercing line|1": {
+      "n": 601,
+      "up": 327,
+      "hits": 327
+    },
+    "opening|5m|hammer|1": {
+      "n": 1109,
+      "up": 558,
+      "hits": 558
+    },
+    "opening|15m|inside bar false breakout|1": {
+      "n": 23,
+      "up": 13,
+      "hits": 13
+    },
+    "12min-left|5m|hammer|1": {
+      "n": 1109,
+      "up": 558,
+      "hits": 558
+    },
+    "12min-left|15m|inside bar false breakout|1": {
+      "n": 23,
+      "up": 13,
+      "hits": 13
+    },
+    "opening|1m|evening star|0": {
+      "n": 608,
+      "up": 331,
+      "hits": 277
+    },
+    "opening|5m|tweezer bottom|1": {
+      "n": 1877,
+      "up": 1014,
+      "hits": 1014
+    },
+    "12min-left|1m|engulfing bar|1": {
+      "n": 111,
+      "up": 61,
+      "hits": 61
+    },
+    "12min-left|5m|tweezer bottom|1": {
+      "n": 1877,
+      "up": 1014,
+      "hits": 1014
+    },
+    "opening|5m|resistance breakout|1": {
+      "n": 1021,
+      "up": 416,
+      "hits": 416
+    },
+    "opening|5m|rectangle upside breakout|1": {
+      "n": 512,
+      "up": 237,
+      "hits": 237
+    },
+    "opening|5m|double bottom|1": {
+      "n": 318,
+      "up": 158,
+      "hits": 158
+    },
+    "opening|5m|triple bottom|1": {
+      "n": 96,
+      "up": 50,
+      "hits": 50
+    },
+    "opening|15m|tweezer bottom|1": {
+      "n": 1855,
+      "up": 922,
+      "hits": 922
+    },
+    "opening|15m|bullish marubozu|1": {
+      "n": 580,
+      "up": 264,
+      "hits": 264
+    },
+    "opening|15m|bullish belt hold|1": {
+      "n": 519,
+      "up": 245,
+      "hits": 245
+    },
+    "12min-left|1m|resistance breakout|1": {
+      "n": 1984,
+      "up": 1514,
+      "hits": 1514
+    },
+    "12min-left|5m|resistance breakout|1": {
+      "n": 1021,
+      "up": 416,
+      "hits": 416
+    },
+    "12min-left|5m|rectangle upside breakout|1": {
+      "n": 512,
+      "up": 237,
+      "hits": 237
+    },
+    "12min-left|5m|double bottom|1": {
+      "n": 318,
+      "up": 158,
+      "hits": 158
+    },
+    "12min-left|5m|triple bottom|1": {
+      "n": 96,
+      "up": 50,
+      "hits": 50
+    },
+    "12min-left|15m|tweezer bottom|1": {
+      "n": 1855,
+      "up": 922,
+      "hits": 922
+    },
+    "12min-left|15m|bullish marubozu|1": {
+      "n": 580,
+      "up": 264,
+      "hits": 264
+    },
+    "12min-left|15m|bullish belt hold|1": {
+      "n": 519,
+      "up": 245,
+      "hits": 245
+    },
+    "opening|1m|shooting star|0": {
+      "n": 667,
+      "up": 315,
+      "hits": 352
+    },
+    "opening|1m|upper liquidity sweep / fakeout|0": {
+      "n": 384,
+      "up": 196,
+      "hits": 188
+    },
+    "opening|15m|resistance breakout|1": {
+      "n": 1035,
+      "up": 407,
+      "hits": 407
+    },
+    "opening|15m|ascending channel · confirmed break|1": {
+      "n": 70,
+      "up": 31,
+      "hits": 31
+    },
+    "opening|15m|three outside up|1": {
+      "n": 330,
+      "up": 167,
+      "hits": 167
+    },
+    "12min-left|15m|resistance breakout|1": {
+      "n": 1035,
+      "up": 407,
+      "hits": 407
+    },
+    "12min-left|15m|ascending channel · confirmed break|1": {
+      "n": 70,
+      "up": 31,
+      "hits": 31
+    },
+    "12min-left|15m|three outside up|1": {
+      "n": 330,
+      "up": 167,
+      "hits": 167
+    },
+    "opening|1m|hammer|1": {
+      "n": 685,
+      "up": 366,
+      "hits": 366
+    },
+    "opening|5m|bearish belt hold|0": {
+      "n": 670,
+      "up": 318,
+      "hits": 352
+    },
+    "opening|15m|dark cloud cover|0": {
+      "n": 572,
+      "up": 286,
+      "hits": 286
+    },
+    "opening|15m|pipe top|0": {
+      "n": 68,
+      "up": 38,
+      "hits": 30
+    },
+    "12min-left|5m|bearish belt hold|0": {
+      "n": 670,
+      "up": 318,
+      "hits": 352
+    },
+    "12min-left|15m|dark cloud cover|0": {
+      "n": 572,
+      "up": 286,
+      "hits": 286
+    },
+    "12min-left|15m|pipe top|0": {
+      "n": 68,
+      "up": 38,
+      "hits": 30
+    },
+    "12min-left|1m|bullish break of structure|1": {
+      "n": 750,
+      "up": 538,
+      "hits": 538
+    },
+    "opening|5m|evening star|0": {
+      "n": 553,
+      "up": 283,
+      "hits": 270
+    },
+    "opening|15m|shooting star|0": {
+      "n": 980,
+      "up": 474,
+      "hits": 506
+    },
+    "12min-left|1m|lower highs / lower lows|0": {
+      "n": 5427,
+      "up": 2144,
+      "hits": 3283
+    },
+    "12min-left|5m|evening star|0": {
+      "n": 553,
+      "up": 283,
+      "hits": 270
+    },
+    "12min-left|15m|shooting star|0": {
+      "n": 980,
+      "up": 474,
+      "hits": 506
+    },
+    "opening|1m|bullish engulfing|1": {
+      "n": 1743,
+      "up": 846,
+      "hits": 846
+    },
+    "opening|1m|tweezer bottom|1": {
+      "n": 1943,
+      "up": 990,
+      "hits": 990
+    },
+    "opening|5m|bearish engulfing|0": {
+      "n": 1881,
+      "up": 943,
+      "hits": 938
+    },
+    "opening|15m|evening star|0": {
+      "n": 579,
+      "up": 300,
+      "hits": 279
+    },
+    "12min-left|5m|bearish engulfing|0": {
+      "n": 1881,
+      "up": 943,
+      "hits": 938
+    },
+    "12min-left|15m|evening star|0": {
+      "n": 579,
+      "up": 300,
+      "hits": 279
+    },
+    "opening|1m|pin bar|0": {
+      "n": 37,
+      "up": 13,
+      "hits": 24
+    },
+    "opening|5m|measured move ab=cd · exhaustion|1": {
+      "n": 632,
+      "up": 348,
+      "hits": 348
+    },
+    "12min-left|1m|directional outside bar|1": {
+      "n": 287,
+      "up": 160,
+      "hits": 160
+    },
+    "12min-left|5m|measured move ab=cd · exhaustion|1": {
+      "n": 632,
+      "up": 348,
+      "hits": 348
+    },
+    "opening|5m|inverted hammer|1": {
+      "n": 990,
+      "up": 553,
+      "hits": 553
+    },
+    "12min-left|5m|inverted hammer|1": {
+      "n": 990,
+      "up": 553,
+      "hits": 553
+    },
+    "opening|1m|three black crows|0": {
+      "n": 455,
+      "up": 207,
+      "hits": 248
+    },
+    "opening|5m|bullish engulfing|1": {
+      "n": 1712,
+      "up": 854,
+      "hits": 854
+    },
+    "12min-left|5m|bullish engulfing|1": {
+      "n": 1712,
+      "up": 854,
+      "hits": 854
+    },
+    "opening|1m|measured move ab=cd · exhaustion|0": {
+      "n": 373,
+      "up": 156,
+      "hits": 217
+    },
+    "opening|5m|dark cloud cover|0": {
+      "n": 564,
+      "up": 263,
+      "hits": 301
+    },
+    "12min-left|1m|rounding top (curvature approximation)|0": {
+      "n": 230,
+      "up": 67,
+      "hits": 163
+    },
+    "12min-left|5m|dark cloud cover|0": {
+      "n": 564,
+      "up": 263,
+      "hits": 301
+    },
+    "opening|1m|morning star|1": {
+      "n": 625,
+      "up": 303,
+      "hits": 303
+    },
+    "opening|15m|ascending channel · confirmed break|0": {
+      "n": 234,
+      "up": 129,
+      "hits": 105
+    },
+    "12min-left|15m|ascending channel · confirmed break|0": {
+      "n": 234,
+      "up": 129,
+      "hits": 105
+    },
+    "opening|1m|engulfing bar|0": {
+      "n": 123,
+      "up": 76,
+      "hits": 47
+    },
+    "opening|1m|pipe top|0": {
+      "n": 132,
+      "up": 68,
+      "hits": 64
+    },
+    "opening|5m|bullish break of structure|1": {
+      "n": 573,
+      "up": 243,
+      "hits": 243
+    },
+    "12min-left|5m|bullish break of structure|1": {
+      "n": 573,
+      "up": 243,
+      "hits": 243
+    },
+    "12min-left|1m|rectangle downside breakout|0": {
+      "n": 700,
+      "up": 208,
+      "hits": 492
+    },
+    "opening|1m|inverted hammer|1": {
+      "n": 591,
+      "up": 306,
+      "hits": 306
+    },
+    "opening|1m|support breakdown|0": {
+      "n": 1473,
+      "up": 748,
+      "hits": 725
+    },
+    "opening|5m|bearish marubozu|0": {
+      "n": 1043,
+      "up": 518,
+      "hits": 525
+    },
+    "opening|5m|bearish break of structure|0": {
+      "n": 622,
+      "up": 353,
+      "hits": 269
+    },
+    "opening|5m|rising wedge · downside break|0": {
+      "n": 129,
+      "up": 58,
+      "hits": 71
+    },
+    "opening|15m|bearish marubozu|0": {
+      "n": 581,
+      "up": 327,
+      "hits": 254
+    },
+    "opening|15m|ascending triangle · downside break|0": {
+      "n": 161,
+      "up": 84,
+      "hits": 77
+    },
+    "opening|15m|inside bar confirmed breakout|0": {
+      "n": 436,
+      "up": 261,
+      "hits": 175
+    },
+    "opening|15m|directional outside bar|0": {
+      "n": 265,
+      "up": 156,
+      "hits": 109
+    },
+    "12min-left|5m|bearish marubozu|0": {
+      "n": 1043,
+      "up": 518,
+      "hits": 525
+    },
+    "12min-left|5m|bearish break of structure|0": {
+      "n": 622,
+      "up": 353,
+      "hits": 269
+    },
+    "12min-left|5m|rising wedge · downside break|0": {
+      "n": 129,
+      "up": 58,
+      "hits": 71
+    },
+    "12min-left|15m|bearish marubozu|0": {
+      "n": 581,
+      "up": 327,
+      "hits": 254
+    },
+    "12min-left|15m|ascending triangle · downside break|0": {
+      "n": 161,
+      "up": 84,
+      "hits": 77
+    },
+    "12min-left|15m|inside bar confirmed breakout|0": {
+      "n": 436,
+      "up": 261,
+      "hits": 175
+    },
+    "12min-left|15m|directional outside bar|0": {
+      "n": 265,
+      "up": 156,
+      "hits": 109
+    },
+    "opening|15m|lower highs / lower lows|0": {
+      "n": 5288,
+      "up": 2849,
+      "hits": 2439
+    },
+    "opening|15m|lower liquidity sweep / fakeout|1": {
+      "n": 678,
+      "up": 359,
+      "hits": 359
+    },
+    "12min-left|15m|lower highs / lower lows|0": {
+      "n": 5288,
+      "up": 2849,
+      "hits": 2439
+    },
+    "12min-left|15m|lower liquidity sweep / fakeout|1": {
+      "n": 678,
+      "up": 359,
+      "hits": 359
+    },
+    "opening|15m|inverted hammer|1": {
+      "n": 854,
+      "up": 456,
+      "hits": 456
+    },
+    "12min-left|1m|piercing line|1": {
+      "n": 591,
+      "up": 240,
+      "hits": 240
+    },
+    "12min-left|15m|inverted hammer|1": {
+      "n": 854,
+      "up": 456,
+      "hits": 456
+    },
+    "opening|1m|piercing line|1": {
+      "n": 539,
+      "up": 294,
+      "hits": 294
+    },
+    "12min-left|1m|upper liquidity sweep / fakeout|0": {
+      "n": 583,
+      "up": 388,
+      "hits": 195
+    },
+    "opening|15m|support breakdown|0": {
+      "n": 1087,
+      "up": 660,
+      "hits": 427
+    },
+    "opening|15m|rectangle downside breakout|0": {
+      "n": 637,
+      "up": 357,
+      "hits": 280
+    },
+    "opening|15m|bearish break of structure|0": {
+      "n": 700,
+      "up": 405,
+      "hits": 295
+    },
+    "opening|15m|double top|0": {
+      "n": 417,
+      "up": 216,
+      "hits": 201
+    },
+    "opening|15m|triple top|0": {
+      "n": 135,
+      "up": 78,
+      "hits": 57
+    },
+    "opening|15m|descending channel · confirmed break|0": {
+      "n": 71,
+      "up": 37,
+      "hits": 34
+    },
+    "12min-left|15m|support breakdown|0": {
+      "n": 1087,
+      "up": 660,
+      "hits": 427
+    },
+    "12min-left|15m|rectangle downside breakout|0": {
+      "n": 637,
+      "up": 357,
+      "hits": 280
+    },
+    "12min-left|15m|bearish break of structure|0": {
+      "n": 700,
+      "up": 405,
+      "hits": 295
+    },
+    "12min-left|15m|double top|0": {
+      "n": 417,
+      "up": 216,
+      "hits": 201
+    },
+    "12min-left|15m|triple top|0": {
+      "n": 135,
+      "up": 78,
+      "hits": 57
+    },
+    "12min-left|15m|descending channel · confirmed break|0": {
+      "n": 71,
+      "up": 37,
+      "hits": 34
+    },
+    "12min-left|1m|rectangle upside breakout|1": {
+      "n": 729,
+      "up": 531,
+      "hits": 531
+    },
+    "12min-left|1m|bullish change of character|1": {
+      "n": 306,
+      "up": 227,
+      "hits": 227
+    },
+    "opening|1m|bearish harami|0": {
+      "n": 561,
+      "up": 259,
+      "hits": 302
+    },
+    "opening|5m|shooting star|0": {
+      "n": 1033,
+      "up": 501,
+      "hits": 532
+    },
+    "12min-left|1m|evening star|0": {
+      "n": 718,
+      "up": 359,
+      "hits": 359
+    },
+    "12min-left|5m|shooting star|0": {
+      "n": 1033,
+      "up": 501,
+      "hits": 532
+    },
+    "opening|5m|three inside up|1": {
+      "n": 58,
+      "up": 22,
+      "hits": 22
+    },
+    "12min-left|5m|three inside up|1": {
+      "n": 58,
+      "up": 22,
+      "hits": 22
+    },
+    "opening|1m|bump and run reversal (slope approximation)|0": {
+      "n": 99,
+      "up": 47,
+      "hits": 52
+    },
+    "12min-left|1m|inverted hammer|1": {
+      "n": 668,
+      "up": 287,
+      "hits": 287
+    },
+    "opening|1m|triple bottom|1": {
+      "n": 48,
+      "up": 15,
+      "hits": 15
+    },
+    "12min-left|1m|bearish change of character|0": {
+      "n": 262,
+      "up": 79,
+      "hits": 183
+    },
+    "opening|5m|engulfing bar|0": {
+      "n": 120,
+      "up": 67,
+      "hits": 53
+    },
+    "12min-left|5m|engulfing bar|0": {
+      "n": 120,
+      "up": 67,
+      "hits": 53
+    },
+    "opening|1m|three outside down|0": {
+      "n": 368,
+      "up": 177,
+      "hits": 191
+    },
+    "12min-left|1m|double bottom|1": {
+      "n": 340,
+      "up": 249,
+      "hits": 249
+    },
+    "opening|15m|upper liquidity sweep / fakeout|0": {
+      "n": 604,
+      "up": 296,
+      "hits": 308
+    },
+    "12min-left|15m|upper liquidity sweep / fakeout|0": {
+      "n": 604,
+      "up": 296,
+      "hits": 308
+    },
+    "opening|15m|bearish harami|0": {
+      "n": 691,
+      "up": 312,
+      "hits": 379
+    },
+    "12min-left|15m|bearish harami|0": {
+      "n": 691,
+      "up": 312,
+      "hits": 379
+    },
+    "12min-left|1m|directional outside bar|0": {
+      "n": 267,
+      "up": 104,
+      "hits": 163
+    },
+    "12min-left|1m|engulfing bar|0": {
+      "n": 123,
+      "up": 65,
+      "hits": 58
+    },
+    "opening|1m|inside bar confirmed breakout|1": {
+      "n": 394,
+      "up": 179,
+      "hits": 179
+    },
+    "opening|1m|three inside up|1": {
+      "n": 45,
+      "up": 23,
+      "hits": 23
+    },
+    "opening|15m|rising wedge · downside break|0": {
+      "n": 150,
+      "up": 81,
+      "hits": 69
+    },
+    "12min-left|15m|rising wedge · downside break|0": {
+      "n": 150,
+      "up": 81,
+      "hits": 69
+    },
+    "opening|1m|dark cloud cover|0": {
+      "n": 519,
+      "up": 261,
+      "hits": 258
+    },
+    "opening|1m|gravestone doji|0": {
+      "n": 317,
+      "up": 152,
+      "hits": 165
+    },
+    "opening|5m|descending triangle · upside break|1": {
+      "n": 116,
+      "up": 52,
+      "hits": 52
+    },
+    "12min-left|5m|descending triangle · upside break|1": {
+      "n": 116,
+      "up": 52,
+      "hits": 52
+    },
+    "opening|5m|bullish change of character|1": {
+      "n": 235,
+      "up": 119,
+      "hits": 119
+    },
+    "opening|15m|bullish change of character|1": {
+      "n": 231,
+      "up": 106,
+      "hits": 106
+    },
+    "12min-left|5m|bullish change of character|1": {
+      "n": 235,
+      "up": 119,
+      "hits": 119
+    },
+    "12min-left|15m|bullish change of character|1": {
+      "n": 231,
+      "up": 106,
+      "hits": 106
+    },
+    "opening|5m|bullish marubozu|1": {
+      "n": 1028,
+      "up": 507,
+      "hits": 507
+    },
+    "opening|5m|directional outside bar|1": {
+      "n": 222,
+      "up": 107,
+      "hits": 107
+    },
+    "opening|15m|three white soldiers|1": {
+      "n": 127,
+      "up": 44,
+      "hits": 44
+    },
+    "12min-left|5m|bullish marubozu|1": {
+      "n": 1028,
+      "up": 507,
+      "hits": 507
+    },
+    "12min-left|5m|directional outside bar|1": {
+      "n": 222,
+      "up": 107,
+      "hits": 107
+    },
+    "12min-left|15m|three white soldiers|1": {
+      "n": 127,
+      "up": 44,
+      "hits": 44
+    },
+    "12min-left|1m|inside bar confirmed breakout|1": {
+      "n": 421,
+      "up": 295,
+      "hits": 295
+    },
+    "opening|15m|bump and run reversal (slope approximation)|1": {
+      "n": 58,
+      "up": 24,
+      "hits": 24
+    },
+    "12min-left|15m|bump and run reversal (slope approximation)|1": {
+      "n": 58,
+      "up": 24,
+      "hits": 24
+    },
+    "opening|1m|directional outside bar|1": {
+      "n": 308,
+      "up": 138,
+      "hits": 138
+    },
+    "opening|5m|three outside down|0": {
+      "n": 346,
+      "up": 181,
+      "hits": 165
+    },
+    "12min-left|5m|three outside down|0": {
+      "n": 346,
+      "up": 181,
+      "hits": 165
+    },
+    "opening|1m|descending channel · confirmed break|1": {
+      "n": 179,
+      "up": 83,
+      "hits": 83
+    },
+    "opening|15m|three inside down|0": {
+      "n": 44,
+      "up": 25,
+      "hits": 19
+    },
+    "12min-left|15m|three inside down|0": {
+      "n": 44,
+      "up": 25,
+      "hits": 19
+    },
+    "opening|5m|bullish belt hold|1": {
+      "n": 690,
+      "up": 362,
+      "hits": 362
+    },
+    "opening|5m|inside bar confirmed breakout|1": {
+      "n": 379,
+      "up": 172,
+      "hits": 172
+    },
+    "opening|5m|three outside up|1": {
+      "n": 383,
+      "up": 179,
+      "hits": 179
+    },
+    "opening|15m|pipe bottom|1": {
+      "n": 63,
+      "up": 26,
+      "hits": 26
+    },
+    "12min-left|1m|rising wedge · downside break|0": {
+      "n": 132,
+      "up": 53,
+      "hits": 79
+    },
+    "12min-left|1m|ascending channel · confirmed break|0": {
+      "n": 189,
+      "up": 66,
+      "hits": 123
+    },
+    "12min-left|5m|bullish belt hold|1": {
+      "n": 690,
+      "up": 362,
+      "hits": 362
+    },
+    "12min-left|5m|inside bar confirmed breakout|1": {
+      "n": 379,
+      "up": 172,
+      "hits": 172
+    },
+    "12min-left|5m|three outside up|1": {
+      "n": 383,
+      "up": 179,
+      "hits": 179
+    },
+    "12min-left|15m|pipe bottom|1": {
+      "n": 63,
+      "up": 26,
+      "hits": 26
+    },
+    "opening|1m|rectangle downside breakout|0": {
+      "n": 517,
+      "up": 267,
+      "hits": 250
+    },
+    "opening|1m|bearish break of structure|0": {
+      "n": 573,
+      "up": 295,
+      "hits": 278
+    },
+    "opening|1m|head and shoulders|0": {
+      "n": 23,
+      "up": 14,
+      "hits": 9
+    },
+    "12min-left|1m|lower liquidity sweep / fakeout|1": {
+      "n": 579,
+      "up": 212,
+      "hits": 212
+    },
+    "opening|5m|symmetrical triangle · downside break|0": {
+      "n": 82,
+      "up": 43,
+      "hits": 39
+    },
+    "12min-left|5m|symmetrical triangle · downside break|0": {
+      "n": 82,
+      "up": 43,
+      "hits": 39
+    },
+    "opening|5m|bullish harami|1": {
+      "n": 738,
+      "up": 405,
+      "hits": 405
+    },
+    "12min-left|5m|bullish harami|1": {
+      "n": 738,
+      "up": 405,
+      "hits": 405
+    },
+    "opening|1m|double bottom|1": {
+      "n": 232,
+      "up": 100,
+      "hits": 100
+    },
+    "opening|1m|rounding bottom (curvature approximation)|1": {
+      "n": 197,
+      "up": 103,
+      "hits": 103
+    },
+    "opening|5m|falling wedge · upside break|1": {
+      "n": 126,
+      "up": 60,
+      "hits": 60
+    },
+    "12min-left|1m|shooting star|0": {
+      "n": 707,
+      "up": 406,
+      "hits": 301
+    },
+    "12min-left|5m|falling wedge · upside break|1": {
+      "n": 126,
+      "up": 60,
+      "hits": 60
+    },
+    "opening|15m|symmetrical triangle · upside break|1": {
+      "n": 104,
+      "up": 47,
+      "hits": 47
+    },
+    "12min-left|15m|symmetrical triangle · upside break|1": {
+      "n": 104,
+      "up": 47,
+      "hits": 47
+    },
+    "opening|15m|hammer|1": {
+      "n": 1036,
+      "up": 538,
+      "hits": 538
+    },
+    "opening|15m|bullish harami|1": {
+      "n": 693,
+      "up": 363,
+      "hits": 363
+    },
+    "12min-left|15m|hammer|1": {
+      "n": 1036,
+      "up": 538,
+      "hits": 538
+    },
+    "12min-left|15m|bullish harami|1": {
+      "n": 693,
+      "up": 363,
+      "hits": 363
+    },
+    "opening|15m|symmetrical triangle · downside break|0": {
+      "n": 102,
+      "up": 52,
+      "hits": 50
+    },
+    "12min-left|15m|symmetrical triangle · downside break|0": {
+      "n": 102,
+      "up": 52,
+      "hits": 50
+    },
+    "opening|1m|symmetrical triangle · upside break|1": {
+      "n": 73,
+      "up": 37,
+      "hits": 37
+    },
+    "opening|1m|bullish change of character|1": {
+      "n": 230,
+      "up": 113,
+      "hits": 113
+    },
+    "12min-left|1m|bearish break of structure|0": {
+      "n": 770,
+      "up": 209,
+      "hits": 561
+    },
+    "12min-left|1m|double top|0": {
+      "n": 275,
+      "up": 88,
+      "hits": 187
+    },
+    "opening|5m|dragonfly doji|1": {
+      "n": 151,
+      "up": 71,
+      "hits": 71
+    },
+    "12min-left|5m|dragonfly doji|1": {
+      "n": 151,
+      "up": 71,
+      "hits": 71
+    },
+    "opening|1m|inside bar breakout|1": {
+      "n": 37,
+      "up": 23,
+      "hits": 23
+    },
+    "opening|5m|inverse head and shoulders|1": {
+      "n": 23,
+      "up": 11,
+      "hits": 11
+    },
+    "12min-left|1m|three outside down|0": {
+      "n": 365,
+      "up": 116,
+      "hits": 249
+    },
+    "12min-left|5m|inverse head and shoulders|1": {
+      "n": 23,
+      "up": 11,
+      "hits": 11
+    },
+    "12min-left|1m|megaphone / broadening structure|1": {
+      "n": 74,
+      "up": 56,
+      "hits": 56
+    },
+    "12min-left|1m|descending channel · confirmed break|1": {
+      "n": 209,
+      "up": 133,
+      "hits": 133
+    },
+    "opening|15m|three outside down|0": {
+      "n": 353,
+      "up": 188,
+      "hits": 165
+    },
+    "12min-left|15m|three outside down|0": {
+      "n": 353,
+      "up": 188,
+      "hits": 165
+    },
+    "12min-left|1m|pin bar|1": {
+      "n": 39,
+      "up": 14,
+      "hits": 14
+    },
+    "opening|5m|lower liquidity sweep / fakeout|1": {
+      "n": 571,
+      "up": 304,
+      "hits": 304
+    },
+    "12min-left|5m|lower liquidity sweep / fakeout|1": {
+      "n": 571,
+      "up": 304,
+      "hits": 304
+    },
+    "opening|5m|inside bar confirmed breakout|0": {
+      "n": 391,
+      "up": 212,
+      "hits": 179
+    },
+    "12min-left|5m|inside bar confirmed breakout|0": {
+      "n": 391,
+      "up": 212,
+      "hits": 179
+    },
+    "12min-left|1m|bump and run reversal (slope approximation)|0": {
+      "n": 108,
+      "up": 30,
+      "hits": 78
+    },
+    "12min-left|1m|measured move ab=cd · exhaustion|1": {
+      "n": 326,
+      "up": 216,
+      "hits": 216
+    },
+    "opening|15m|piercing line|1": {
+      "n": 609,
+      "up": 299,
+      "hits": 299
+    },
+    "12min-left|15m|piercing line|1": {
+      "n": 609,
+      "up": 299,
+      "hits": 299
+    },
+    "opening|1m|lower liquidity sweep / fakeout|1": {
+      "n": 382,
+      "up": 204,
+      "hits": 204
+    },
+    "opening|1m|rising wedge · downside break|0": {
+      "n": 146,
+      "up": 59,
+      "hits": 87
+    },
+    "opening|5m|directional outside bar|0": {
+      "n": 210,
+      "up": 109,
+      "hits": 101
+    },
+    "12min-left|5m|directional outside bar|0": {
+      "n": 210,
+      "up": 109,
+      "hits": 101
+    },
+    "opening|1m|ascending triangle · upside break|1": {
+      "n": 46,
+      "up": 24,
+      "hits": 24
+    },
+    "12min-left|1m|gravestone doji|0": {
+      "n": 262,
+      "up": 146,
+      "hits": 116
+    },
+    "12min-left|1m|hanging man|0": {
+      "n": 698,
+      "up": 411,
+      "hits": 287
+    },
+    "opening|5m|measured move ab=cd · exhaustion|0": {
+      "n": 549,
+      "up": 296,
+      "hits": 253
+    },
+    "12min-left|5m|measured move ab=cd · exhaustion|0": {
+      "n": 549,
+      "up": 296,
+      "hits": 253
+    },
+    "12min-left|1m|three white soldiers|1": {
+      "n": 522,
+      "up": 433,
+      "hits": 433
+    },
+    "opening|1m|inside bar confirmed breakout|0": {
+      "n": 384,
+      "up": 192,
+      "hits": 192
+    },
+    "opening|5m|ascending channel · confirmed break|1": {
+      "n": 57,
+      "up": 28,
+      "hits": 28
+    },
+    "12min-left|5m|ascending channel · confirmed break|1": {
+      "n": 57,
+      "up": 28,
+      "hits": 28
+    },
+    "12min-left|1m|inside bar confirmed breakout|0": {
+      "n": 393,
+      "up": 130,
+      "hits": 263
+    },
+    "opening|15m|rounding bottom (curvature approximation)|1": {
+      "n": 167,
+      "up": 67,
+      "hits": 67
+    },
+    "12min-left|15m|rounding bottom (curvature approximation)|1": {
+      "n": 167,
+      "up": 67,
+      "hits": 67
+    },
+    "opening|5m|bump and run reversal (slope approximation)|0": {
+      "n": 60,
+      "up": 33,
+      "hits": 27
+    },
+    "12min-left|5m|bump and run reversal (slope approximation)|0": {
+      "n": 60,
+      "up": 33,
+      "hits": 27
+    },
+    "opening|1m|measured move ab=cd · exhaustion|1": {
+      "n": 379,
+      "up": 216,
+      "hits": 216
+    },
+    "opening|5m|gravestone doji|0": {
+      "n": 142,
+      "up": 66,
+      "hits": 76
+    },
+    "12min-left|5m|gravestone doji|0": {
+      "n": 142,
+      "up": 66,
+      "hits": 76
+    },
+    "12min-left|1m|bearish flag (price-only)|0": {
+      "n": 18,
+      "up": 9,
+      "hits": 9
+    },
+    "opening|1m|bump and run reversal (slope approximation)|1": {
+      "n": 121,
+      "up": 66,
+      "hits": 66
+    },
+    "12min-left|1m|dragonfly doji|1": {
+      "n": 246,
+      "up": 112,
+      "hits": 112
+    },
+    "opening|1m|bullish harami|1": {
+      "n": 586,
+      "up": 327,
+      "hits": 327
+    },
+    "opening|1m|rectangle upside breakout|1": {
+      "n": 555,
+      "up": 267,
+      "hits": 267
+    },
+    "opening|5m|butterfly harmonic (ratio approximation)|1": {
+      "n": 39,
+      "up": 18,
+      "hits": 18
+    },
+    "12min-left|5m|butterfly harmonic (ratio approximation)|1": {
+      "n": 39,
+      "up": 18,
+      "hits": 18
+    },
+    "opening|15m|wyckoff spring proxy|1": {
+      "n": 58,
+      "up": 27,
+      "hits": 27
+    },
+    "12min-left|15m|wyckoff spring proxy|1": {
+      "n": 58,
+      "up": 27,
+      "hits": 27
+    },
+    "opening|1m|bearish change of character|0": {
+      "n": 212,
+      "up": 108,
+      "hits": 104
+    },
+    "opening|15m|measured move ab=cd · exhaustion|1": {
+      "n": 636,
+      "up": 319,
+      "hits": 319
+    },
+    "opening|15m|gartley harmonic (ratio approximation)|1": {
+      "n": 44,
+      "up": 21,
+      "hits": 21
+    },
+    "12min-left|15m|measured move ab=cd · exhaustion|1": {
+      "n": 636,
+      "up": 319,
+      "hits": 319
+    },
+    "12min-left|15m|gartley harmonic (ratio approximation)|1": {
+      "n": 44,
+      "up": 21,
+      "hits": 21
+    },
+    "opening|1m|bullish abandoned baby|1": {
+      "n": 13,
+      "up": 8,
+      "hits": 8
+    },
+    "opening|15m|descending channel · confirmed break|1": {
+      "n": 237,
+      "up": 121,
+      "hits": 121
+    },
+    "12min-left|15m|descending channel · confirmed break|1": {
+      "n": 237,
+      "up": 121,
+      "hits": 121
+    },
+    "opening|1m|triple top|0": {
+      "n": 41,
+      "up": 18,
+      "hits": 23
+    },
+    "opening|1m|dragonfly doji|1": {
+      "n": 291,
+      "up": 151,
+      "hits": 151
+    },
+    "opening|5m|descending channel · confirmed break|1": {
+      "n": 213,
+      "up": 114,
+      "hits": 114
+    },
+    "12min-left|5m|descending channel · confirmed break|1": {
+      "n": 213,
+      "up": 114,
+      "hits": 114
+    },
+    "opening|1m|engulfing bar|1": {
+      "n": 113,
+      "up": 54,
+      "hits": 54
+    },
+    "opening|5m|rounding bottom (curvature approximation)|1": {
+      "n": 167,
+      "up": 67,
+      "hits": 67
+    },
+    "opening|15m|descending triangle · upside break|1": {
+      "n": 133,
+      "up": 61,
+      "hits": 61
+    },
+    "12min-left|5m|rounding bottom (curvature approximation)|1": {
+      "n": 167,
+      "up": 67,
+      "hits": 67
+    },
+    "12min-left|15m|descending triangle · upside break|1": {
+      "n": 133,
+      "up": 61,
+      "hits": 61
+    },
+    "opening|1m|directional outside bar|0": {
+      "n": 307,
+      "up": 168,
+      "hits": 139
+    },
+    "opening|15m|bearish change of character|0": {
+      "n": 261,
+      "up": 136,
+      "hits": 125
+    },
+    "12min-left|15m|bearish change of character|0": {
+      "n": 261,
+      "up": 136,
+      "hits": 125
+    },
+    "opening|15m|megaphone / broadening structure|0": {
+      "n": 69,
+      "up": 34,
+      "hits": 35
+    },
+    "12min-left|15m|megaphone / broadening structure|0": {
+      "n": 69,
+      "up": 34,
+      "hits": 35
+    },
+    "opening|5m|cup and handle (price-only)|1": {
+      "n": 25,
+      "up": 6,
+      "hits": 6
+    },
+    "12min-left|5m|cup and handle (price-only)|1": {
+      "n": 25,
+      "up": 6,
+      "hits": 6
+    },
+    "12min-left|1m|falling wedge · upside break|1": {
+      "n": 127,
+      "up": 75,
+      "hits": 75
+    },
+    "opening|5m|rising wedge · upside break|1": {
+      "n": 26,
+      "up": 8,
+      "hits": 8
+    },
+    "opening|15m|megaphone / broadening structure|1": {
+      "n": 73,
+      "up": 30,
+      "hits": 30
+    },
+    "12min-left|5m|rising wedge · upside break|1": {
+      "n": 26,
+      "up": 8,
+      "hits": 8
+    },
+    "12min-left|15m|megaphone / broadening structure|1": {
+      "n": 73,
+      "up": 30,
+      "hits": 30
+    },
+    "opening|15m|cup and handle (price-only)|1": {
+      "n": 18,
+      "up": 6,
+      "hits": 6
+    },
+    "12min-left|15m|cup and handle (price-only)|1": {
+      "n": 18,
+      "up": 6,
+      "hits": 6
+    },
+    "opening|1m|rounding top (curvature approximation)|0": {
+      "n": 182,
+      "up": 91,
+      "hits": 91
+    },
+    "opening|5m|symmetrical triangle · upside break|1": {
+      "n": 76,
+      "up": 35,
+      "hits": 35
+    },
+    "12min-left|5m|symmetrical triangle · upside break|1": {
+      "n": 76,
+      "up": 35,
+      "hits": 35
+    },
+    "opening|5m|three black crows|0": {
+      "n": 201,
+      "up": 122,
+      "hits": 79
+    },
+    "12min-left|5m|three black crows|0": {
+      "n": 201,
+      "up": 122,
+      "hits": 79
+    },
+    "opening|1m|ascending channel · confirmed break|0": {
+      "n": 183,
+      "up": 75,
+      "hits": 108
+    },
+    "opening|15m|engulfing bar|1": {
+      "n": 129,
+      "up": 65,
+      "hits": 65
+    },
+    "12min-left|15m|engulfing bar|1": {
+      "n": 129,
+      "up": 65,
+      "hits": 65
+    },
+    "opening|15m|three black crows|0": {
+      "n": 129,
+      "up": 74,
+      "hits": 55
+    },
+    "12min-left|15m|three black crows|0": {
+      "n": 129,
+      "up": 74,
+      "hits": 55
+    },
+    "opening|5m|pipe bottom|1": {
+      "n": 90,
+      "up": 50,
+      "hits": 50
+    },
+    "12min-left|5m|pipe bottom|1": {
+      "n": 90,
+      "up": 50,
+      "hits": 50
+    },
+    "opening|5m|three white soldiers|1": {
+      "n": 196,
+      "up": 83,
+      "hits": 83
+    },
+    "12min-left|5m|three white soldiers|1": {
+      "n": 196,
+      "up": 83,
+      "hits": 83
+    },
+    "opening|1m|inverse cup and handle (price-only)|0": {
+      "n": 56,
+      "up": 35,
+      "hits": 21
+    },
+    "opening|5m|ascending channel · confirmed break|0": {
+      "n": 175,
+      "up": 92,
+      "hits": 83
+    },
+    "12min-left|5m|ascending channel · confirmed break|0": {
+      "n": 175,
+      "up": 92,
+      "hits": 83
+    },
+    "12min-left|1m|symmetrical triangle · upside break|1": {
+      "n": 68,
+      "up": 42,
+      "hits": 42
+    },
+    "12min-left|1m|rounding bottom (curvature approximation)|1": {
+      "n": 224,
+      "up": 167,
+      "hits": 167
+    },
+    "opening|1m|diamond downside break (approximation)|0": {
+      "n": 16,
+      "up": 11,
+      "hits": 5
+    },
+    "opening|5m|pipe top|0": {
+      "n": 81,
+      "up": 35,
+      "hits": 46
+    },
+    "12min-left|5m|pipe top|0": {
+      "n": 81,
+      "up": 35,
+      "hits": 46
+    },
+    "opening|15m|bullish pennant (price-only)|1": {
+      "n": 9,
+      "up": 2,
+      "hits": 2
+    },
+    "12min-left|15m|bullish pennant (price-only)|1": {
+      "n": 9,
+      "up": 2,
+      "hits": 2
+    },
+    "12min-left|1m|megaphone / broadening structure|0": {
+      "n": 78,
+      "up": 25,
+      "hits": 53
+    },
+    "opening|1m|symmetrical triangle · downside break|0": {
+      "n": 73,
+      "up": 32,
+      "hits": 41
+    },
+    "12min-left|1m|inverse head and shoulders|1": {
+      "n": 25,
+      "up": 18,
+      "hits": 18
+    },
+    "opening|15m|wyckoff upthrust proxy|0": {
+      "n": 51,
+      "up": 32,
+      "hits": 19
+    },
+    "12min-left|15m|wyckoff upthrust proxy|0": {
+      "n": 51,
+      "up": 32,
+      "hits": 19
+    },
+    "12min-left|1m|inside bar false breakout|0": {
+      "n": 18,
+      "up": 11,
+      "hits": 7
+    },
+    "opening|5m|bump and run reversal (slope approximation)|1": {
+      "n": 67,
+      "up": 36,
+      "hits": 36
+    },
+    "12min-left|5m|bump and run reversal (slope approximation)|1": {
+      "n": 67,
+      "up": 36,
+      "hits": 36
+    },
+    "opening|15m|directional outside bar|1": {
+      "n": 227,
+      "up": 98,
+      "hits": 98
+    },
+    "12min-left|15m|directional outside bar|1": {
+      "n": 227,
+      "up": 98,
+      "hits": 98
+    },
+    "12min-left|1m|inverse cup and handle (price-only)|0": {
+      "n": 43,
+      "up": 18,
+      "hits": 25
+    },
+    "12min-left|1m|descending triangle · upside break|1": {
+      "n": 93,
+      "up": 63,
+      "hits": 63
+    },
+    "opening|15m|rounding top (curvature approximation)|0": {
+      "n": 129,
+      "up": 72,
+      "hits": 57
+    },
+    "12min-left|15m|rounding top (curvature approximation)|0": {
+      "n": 129,
+      "up": 72,
+      "hits": 57
+    },
+    "opening|15m|dragonfly doji|1": {
+      "n": 81,
+      "up": 42,
+      "hits": 42
+    },
+    "12min-left|15m|dragonfly doji|1": {
+      "n": 81,
+      "up": 42,
+      "hits": 42
+    },
+    "12min-left|1m|bump and run reversal (slope approximation)|1": {
+      "n": 113,
+      "up": 82,
+      "hits": 82
+    },
+    "opening|1m|pin bar|1": {
+      "n": 29,
+      "up": 14,
+      "hits": 14
+    },
+    "12min-left|1m|triple top|0": {
+      "n": 85,
+      "up": 22,
+      "hits": 63
+    },
+    "opening|1m|descending triangle · upside break|1": {
+      "n": 106,
+      "up": 50,
+      "hits": 50
+    },
+    "12min-left|1m|three inside up|1": {
+      "n": 69,
+      "up": 36,
+      "hits": 36
+    },
+    "12min-left|1m|cup and handle (price-only)|1": {
+      "n": 58,
+      "up": 35,
+      "hits": 35
+    },
+    "opening|5m|wyckoff upthrust proxy|0": {
+      "n": 33,
+      "up": 18,
+      "hits": 15
+    },
+    "12min-left|5m|wyckoff upthrust proxy|0": {
+      "n": 33,
+      "up": 18,
+      "hits": 15
+    },
+    "opening|1m|pipe bottom|1": {
+      "n": 130,
+      "up": 79,
+      "hits": 79
+    },
+    "opening|5m|rounding top (curvature approximation)|0": {
+      "n": 183,
+      "up": 104,
+      "hits": 79
+    },
+    "12min-left|5m|rounding top (curvature approximation)|0": {
+      "n": 183,
+      "up": 104,
+      "hits": 79
+    },
+    "12min-left|1m|inside bar breakout|1": {
+      "n": 34,
+      "up": 22,
+      "hits": 22
+    },
+    "opening|15m|falling wedge · upside break|1": {
+      "n": 125,
+      "up": 65,
+      "hits": 65
+    },
+    "12min-left|15m|falling wedge · upside break|1": {
+      "n": 125,
+      "up": 65,
+      "hits": 65
+    },
+    "opening|1m|double top|0": {
+      "n": 235,
+      "up": 125,
+      "hits": 110
+    },
+    "opening|15m|butterfly harmonic (ratio approximation)|0": {
+      "n": 18,
+      "up": 8,
+      "hits": 10
+    },
+    "12min-left|15m|butterfly harmonic (ratio approximation)|0": {
+      "n": 18,
+      "up": 8,
+      "hits": 10
+    },
+    "opening|1m|descending channel · confirmed break|0": {
+      "n": 49,
+      "up": 21,
+      "hits": 28
+    },
+    "opening|15m|bump and run reversal (slope approximation)|0": {
+      "n": 48,
+      "up": 27,
+      "hits": 21
+    },
+    "12min-left|15m|bump and run reversal (slope approximation)|0": {
+      "n": 48,
+      "up": 27,
+      "hits": 21
+    },
+    "12min-left|1m|wyckoff upthrust proxy|0": {
+      "n": 32,
+      "up": 15,
+      "hits": 17
+    },
+    "opening|1m|butterfly harmonic (ratio approximation)|0": {
+      "n": 20,
+      "up": 8,
+      "hits": 12
+    },
+    "12min-left|1m|measured move ab=cd · exhaustion|0": {
+      "n": 322,
+      "up": 106,
+      "hits": 216
+    },
+    "opening|1m|megaphone / broadening structure|0": {
+      "n": 47,
+      "up": 24,
+      "hits": 23
+    },
+    "opening|5m|megaphone / broadening structure|0": {
+      "n": 47,
+      "up": 24,
+      "hits": 23
+    },
+    "12min-left|5m|megaphone / broadening structure|0": {
+      "n": 47,
+      "up": 24,
+      "hits": 23
+    },
+    "opening|1m|ascending channel · confirmed break|1": {
+      "n": 38,
+      "up": 19,
+      "hits": 19
+    },
+    "opening|15m|gravestone doji|0": {
+      "n": 74,
+      "up": 35,
+      "hits": 39
+    },
+    "12min-left|15m|gravestone doji|0": {
+      "n": 74,
+      "up": 35,
+      "hits": 39
+    },
+    "opening|15m|diamond downside break (approximation)|0": {
+      "n": 11,
+      "up": 5,
+      "hits": 6
+    },
+    "12min-left|15m|diamond downside break (approximation)|0": {
+      "n": 11,
+      "up": 5,
+      "hits": 6
+    },
+    "opening|5m|ascending triangle · downside break|0": {
+      "n": 113,
+      "up": 64,
+      "hits": 49
+    },
+    "12min-left|5m|ascending triangle · downside break|0": {
+      "n": 113,
+      "up": 64,
+      "hits": 49
+    },
+    "opening|5m|engulfing bar|1": {
+      "n": 100,
+      "up": 45,
+      "hits": 45
+    },
+    "opening|5m|inside bar breakout|1": {
+      "n": 39,
+      "up": 15,
+      "hits": 15
+    },
+    "12min-left|5m|engulfing bar|1": {
+      "n": 100,
+      "up": 45,
+      "hits": 45
+    },
+    "12min-left|5m|inside bar breakout|1": {
+      "n": 39,
+      "up": 15,
+      "hits": 15
+    },
+    "12min-left|1m|triple bottom|1": {
+      "n": 63,
+      "up": 46,
+      "hits": 46
+    },
+    "opening|15m|pin bar|0": {
+      "n": 35,
+      "up": 23,
+      "hits": 12
+    },
+    "12min-left|15m|pin bar|0": {
+      "n": 35,
+      "up": 23,
+      "hits": 12
+    },
+    "opening|1m|three inside down|0": {
+      "n": 54,
+      "up": 30,
+      "hits": 24
+    },
+    "opening|1m|ascending triangle · downside break|0": {
+      "n": 85,
+      "up": 41,
+      "hits": 44
+    },
+    "12min-left|1m|symmetrical triangle · downside break|0": {
+      "n": 67,
+      "up": 26,
+      "hits": 41
+    },
+    "12min-left|1m|wyckoff spring proxy|1": {
+      "n": 43,
+      "up": 22,
+      "hits": 22
+    },
+    "12min-left|1m|inside bar breakout|0": {
+      "n": 34,
+      "up": 19,
+      "hits": 15
+    },
+    "12min-left|1m|ascending triangle · downside break|0": {
+      "n": 92,
+      "up": 30,
+      "hits": 62
+    },
+    "opening|15m|descending triangle · downside break|0": {
+      "n": 81,
+      "up": 41,
+      "hits": 40
+    },
+    "12min-left|15m|descending triangle · downside break|0": {
+      "n": 81,
+      "up": 41,
+      "hits": 40
+    },
+    "opening|5m|butterfly harmonic (ratio approximation)|0": {
+      "n": 41,
+      "up": 22,
+      "hits": 19
+    },
+    "12min-left|5m|butterfly harmonic (ratio approximation)|0": {
+      "n": 41,
+      "up": 22,
+      "hits": 19
+    },
+    "opening|5m|descending channel · confirmed break|0": {
+      "n": 72,
+      "up": 43,
+      "hits": 29
+    },
+    "12min-left|5m|descending channel · confirmed break|0": {
+      "n": 72,
+      "up": 43,
+      "hits": 29
+    },
+    "opening|5m|inside bar breakout|0": {
+      "n": 39,
+      "up": 24,
+      "hits": 15
+    },
+    "12min-left|5m|inside bar breakout|0": {
+      "n": 39,
+      "up": 24,
+      "hits": 15
+    },
+    "opening|5m|megaphone / broadening structure|1": {
+      "n": 56,
+      "up": 19,
+      "hits": 19
+    },
+    "12min-left|5m|megaphone / broadening structure|1": {
+      "n": 56,
+      "up": 19,
+      "hits": 19
+    },
+    "opening|15m|inside bar breakout|1": {
+      "n": 31,
+      "up": 18,
+      "hits": 18
+    },
+    "12min-left|15m|inside bar breakout|1": {
+      "n": 31,
+      "up": 18,
+      "hits": 18
+    },
+    "12min-left|1m|head and shoulders|0": {
+      "n": 35,
+      "up": 10,
+      "hits": 25
+    },
+    "opening|5m|inside bar false breakout|0": {
+      "n": 19,
+      "up": 14,
+      "hits": 5
+    },
+    "12min-left|5m|inside bar false breakout|0": {
+      "n": 19,
+      "up": 14,
+      "hits": 5
+    },
+    "opening|5m|head and shoulders|0": {
+      "n": 30,
+      "up": 10,
+      "hits": 20
+    },
+    "12min-left|5m|head and shoulders|0": {
+      "n": 30,
+      "up": 10,
+      "hits": 20
+    },
+    "opening|5m|inverse cup and handle (price-only)|0": {
+      "n": 35,
+      "up": 25,
+      "hits": 10
+    },
+    "12min-left|5m|inverse cup and handle (price-only)|0": {
+      "n": 35,
+      "up": 25,
+      "hits": 10
+    },
+    "12min-left|1m|three inside down|0": {
+      "n": 73,
+      "up": 36,
+      "hits": 37
+    },
+    "opening|5m|falling wedge · downside break|0": {
+      "n": 30,
+      "up": 18,
+      "hits": 12
+    },
+    "12min-left|5m|falling wedge · downside break|0": {
+      "n": 30,
+      "up": 18,
+      "hits": 12
+    },
+    "opening|15m|bullish abandoned baby|1": {
+      "n": 15,
+      "up": 6,
+      "hits": 6
+    },
+    "12min-left|15m|bullish abandoned baby|1": {
+      "n": 15,
+      "up": 6,
+      "hits": 6
+    },
+    "opening|5m|three inside down|0": {
+      "n": 50,
+      "up": 26,
+      "hits": 24
+    },
+    "12min-left|5m|three inside down|0": {
+      "n": 50,
+      "up": 26,
+      "hits": 24
+    },
+    "12min-left|1m|diamond downside break (approximation)|0": {
+      "n": 18,
+      "up": 5,
+      "hits": 13
+    },
+    "12min-left|1m|descending triangle · downside break|0": {
+      "n": 54,
+      "up": 15,
+      "hits": 39
+    },
+    "opening|1m|cup and handle (price-only)|1": {
+      "n": 50,
+      "up": 20,
+      "hits": 20
+    },
+    "opening|15m|inverse head and shoulders|1": {
+      "n": 40,
+      "up": 17,
+      "hits": 17
+    },
+    "12min-left|15m|inverse head and shoulders|1": {
+      "n": 40,
+      "up": 17,
+      "hits": 17
+    },
+    "opening|15m|inside bar breakout|0": {
+      "n": 25,
+      "up": 17,
+      "hits": 8
+    },
+    "12min-left|15m|inside bar breakout|0": {
+      "n": 24,
+      "up": 17,
+      "hits": 7
+    },
+    "12min-left|1m|high-and-tight flag (price-only)|1": {
+      "n": 9,
+      "up": 4,
+      "hits": 4
+    },
+    "12min-left|1m|ascending channel · confirmed break|1": {
+      "n": 61,
+      "up": 49,
+      "hits": 49
+    },
+    "opening|1m|inside bar breakout|0": {
+      "n": 21,
+      "up": 8,
+      "hits": 13
+    },
+    "opening|1m|high-and-tight flag (price-only)|1": {
+      "n": 15,
+      "up": 4,
+      "hits": 4
+    },
+    "12min-left|1m|butterfly harmonic (ratio approximation)|1": {
+      "n": 20,
+      "up": 11,
+      "hits": 11
+    },
+    "12min-left|1m|bearish kicker|0": {
+      "n": 2,
+      "up": 2,
+      "hits": 0
+    },
+    "opening|5m|gartley harmonic (ratio approximation)|1": {
+      "n": 59,
+      "up": 32,
+      "hits": 32
+    },
+    "12min-left|5m|gartley harmonic (ratio approximation)|1": {
+      "n": 59,
+      "up": 32,
+      "hits": 32
+    },
+    "opening|5m|ascending triangle · upside break|1": {
+      "n": 51,
+      "up": 18,
+      "hits": 18
+    },
+    "12min-left|5m|ascending triangle · upside break|1": {
+      "n": 51,
+      "up": 18,
+      "hits": 18
+    },
+    "opening|5m|bat harmonic (ratio approximation)|0": {
+      "n": 12,
+      "up": 6,
+      "hits": 6
+    },
+    "12min-left|5m|bat harmonic (ratio approximation)|0": {
+      "n": 12,
+      "up": 6,
+      "hits": 6
+    },
+    "opening|5m|wyckoff spring proxy|1": {
+      "n": 49,
+      "up": 22,
+      "hits": 22
+    },
+    "12min-left|5m|wyckoff spring proxy|1": {
+      "n": 49,
+      "up": 22,
+      "hits": 22
+    },
+    "opening|1m|wyckoff spring proxy|1": {
+      "n": 16,
+      "up": 9,
+      "hits": 9
+    },
+    "opening|1m|falling wedge · downside break|0": {
+      "n": 33,
+      "up": 15,
+      "hits": 18
+    },
+    "opening|15m|inside bar false breakout|0": {
+      "n": 24,
+      "up": 14,
+      "hits": 10
+    },
+    "12min-left|15m|inside bar false breakout|0": {
+      "n": 24,
+      "up": 14,
+      "hits": 10
+    },
+    "12min-left|1m|rising wedge · upside break|1": {
+      "n": 39,
+      "up": 29,
+      "hits": 29
+    },
+    "12min-left|1m|descending channel · confirmed break|0": {
+      "n": 58,
+      "up": 15,
+      "hits": 43
+    },
+    "opening|5m|pin bar|1": {
+      "n": 60,
+      "up": 27,
+      "hits": 27
+    },
+    "opening|5m|inside bar false breakout|1": {
+      "n": 20,
+      "up": 15,
+      "hits": 15
+    },
+    "12min-left|5m|pin bar|1": {
+      "n": 60,
+      "up": 27,
+      "hits": 27
+    },
+    "12min-left|5m|inside bar false breakout|1": {
+      "n": 20,
+      "up": 15,
+      "hits": 15
+    },
+    "opening|5m|diamond downside break (approximation)|0": {
+      "n": 7,
+      "up": 4,
+      "hits": 3
+    },
+    "12min-left|5m|diamond downside break (approximation)|0": {
+      "n": 7,
+      "up": 4,
+      "hits": 3
+    },
+    "12min-left|1m|butterfly harmonic (ratio approximation)|0": {
+      "n": 22,
+      "up": 12,
+      "hits": 10
+    },
+    "opening|15m|three inside up|1": {
+      "n": 49,
+      "up": 18,
+      "hits": 18
+    },
+    "12min-left|15m|three inside up|1": {
+      "n": 49,
+      "up": 18,
+      "hits": 18
+    },
+    "opening|1m|inside bar false breakout|0": {
+      "n": 16,
+      "up": 9,
+      "hits": 7
+    },
+    "12min-left|1m|falling wedge · downside break|0": {
+      "n": 30,
+      "up": 11,
+      "hits": 19
+    },
+    "opening|5m|pin bar|0": {
+      "n": 63,
+      "up": 32,
+      "hits": 31
+    },
+    "12min-left|5m|pin bar|0": {
+      "n": 63,
+      "up": 32,
+      "hits": 31
+    },
+    "12min-left|1m|pin bar|0": {
+      "n": 46,
+      "up": 31,
+      "hits": 15
+    },
+    "opening|1m|megaphone / broadening structure|1": {
+      "n": 48,
+      "up": 23,
+      "hits": 23
+    },
+    "opening|15m|diamond upside break (approximation)|1": {
+      "n": 13,
+      "up": 4,
+      "hits": 4
+    },
+    "12min-left|15m|diamond upside break (approximation)|1": {
+      "n": 13,
+      "up": 4,
+      "hits": 4
+    },
+    "opening|5m|descending triangle · downside break|0": {
+      "n": 75,
+      "up": 35,
+      "hits": 40
+    },
+    "12min-left|5m|descending triangle · downside break|0": {
+      "n": 75,
+      "up": 35,
+      "hits": 40
+    },
+    "opening|5m|bearish pennant (price-only)|0": {
+      "n": 8,
+      "up": 2,
+      "hits": 6
+    },
+    "12min-left|5m|bearish pennant (price-only)|0": {
+      "n": 8,
+      "up": 2,
+      "hits": 6
+    },
+    "opening|15m|butterfly harmonic (ratio approximation)|1": {
+      "n": 40,
+      "up": 17,
+      "hits": 17
+    },
+    "12min-left|15m|butterfly harmonic (ratio approximation)|1": {
+      "n": 40,
+      "up": 17,
+      "hits": 17
+    },
+    "opening|15m|falling wedge · downside break|0": {
+      "n": 28,
+      "up": 12,
+      "hits": 16
+    },
+    "12min-left|15m|falling wedge · downside break|0": {
+      "n": 28,
+      "up": 12,
+      "hits": 16
+    },
+    "opening|1m|descending triangle · downside break|0": {
+      "n": 43,
+      "up": 22,
+      "hits": 21
+    },
+    "opening|1m|rising wedge · upside break|1": {
+      "n": 28,
+      "up": 11,
+      "hits": 11
+    },
+    "opening|15m|head and shoulders|0": {
+      "n": 28,
+      "up": 17,
+      "hits": 11
+    },
+    "opening|15m|inverse cup and handle (price-only)|0": {
+      "n": 13,
+      "up": 4,
+      "hits": 9
+    },
+    "12min-left|15m|head and shoulders|0": {
+      "n": 28,
+      "up": 17,
+      "hits": 11
+    },
+    "12min-left|15m|inverse cup and handle (price-only)|0": {
+      "n": 13,
+      "up": 4,
+      "hits": 9
+    },
+    "opening|15m|rising wedge · upside break|1": {
+      "n": 29,
+      "up": 14,
+      "hits": 14
+    },
+    "12min-left|15m|rising wedge · upside break|1": {
+      "n": 29,
+      "up": 14,
+      "hits": 14
+    },
+    "opening|1m|gartley harmonic (ratio approximation)|1": {
+      "n": 17,
+      "up": 8,
+      "hits": 8
+    },
+    "opening|1m|gartley harmonic (ratio approximation)|0": {
+      "n": 22,
+      "up": 9,
+      "hits": 13
+    },
+    "12min-left|1m|gartley harmonic (ratio approximation)|0": {
+      "n": 17,
+      "up": 8,
+      "hits": 9
+    },
+    "opening|15m|bat harmonic (ratio approximation)|0": {
+      "n": 7,
+      "up": 5,
+      "hits": 2
+    },
+    "12min-left|15m|bat harmonic (ratio approximation)|0": {
+      "n": 7,
+      "up": 5,
+      "hits": 2
+    },
+    "opening|1m|diamond upside break (approximation)|1": {
+      "n": 14,
+      "up": 8,
+      "hits": 8
+    },
+    "12min-left|1m|bullish flag (price-only)|1": {
+      "n": 25,
+      "up": 16,
+      "hits": 16
+    },
+    "12min-left|1m|bearish pennant (price-only)|0": {
+      "n": 7,
+      "up": 2,
+      "hits": 5
+    },
+    "opening|1m|wyckoff upthrust proxy|0": {
+      "n": 26,
+      "up": 15,
+      "hits": 11
+    },
+    "opening|1m|bearish pennant (price-only)|0": {
+      "n": 11,
+      "up": 4,
+      "hits": 7
+    },
+    "12min-left|1m|inside bar false breakout|1": {
+      "n": 8,
+      "up": 4,
+      "hits": 4
+    },
+    "12min-left|1m|diamond upside break (approximation)|1": {
+      "n": 11,
+      "up": 10,
+      "hits": 10
+    },
+    "opening|15m|pin bar|1": {
+      "n": 33,
+      "up": 19,
+      "hits": 19
+    },
+    "12min-left|15m|pin bar|1": {
+      "n": 33,
+      "up": 19,
+      "hits": 19
+    },
+    "opening|1m|butterfly harmonic (ratio approximation)|1": {
+      "n": 14,
+      "up": 7,
+      "hits": 7
+    },
+    "opening|1m|bat harmonic (ratio approximation)|1": {
+      "n": 4,
+      "up": 1,
+      "hits": 1
+    },
+    "opening|15m|bearish flag (price-only)|0": {
+      "n": 3,
+      "up": 2,
+      "hits": 1
+    },
+    "12min-left|15m|bearish flag (price-only)|0": {
+      "n": 3,
+      "up": 2,
+      "hits": 1
+    },
+    "12min-left|1m|ascending triangle · upside break|1": {
+      "n": 59,
+      "up": 48,
+      "hits": 48
+    },
+    "opening|1m|inverse head and shoulders|1": {
+      "n": 20,
+      "up": 8,
+      "hits": 8
+    },
+    "opening|1m|bearish flag (price-only)|0": {
+      "n": 21,
+      "up": 10,
+      "hits": 11
+    },
+    "opening|1m|bullish flag (price-only)|1": {
+      "n": 19,
+      "up": 9,
+      "hits": 9
+    },
+    "12min-left|1m|bullish abandoned baby|1": {
+      "n": 15,
+      "up": 7,
+      "hits": 7
+    },
+    "opening|5m|diamond upside break (approximation)|1": {
+      "n": 4,
+      "up": 3,
+      "hits": 3
+    },
+    "12min-left|5m|diamond upside break (approximation)|1": {
+      "n": 4,
+      "up": 3,
+      "hits": 3
+    },
+    "opening|5m|crab harmonic (ratio approximation)|0": {
+      "n": 1,
+      "up": 0,
+      "hits": 1
+    },
+    "12min-left|5m|crab harmonic (ratio approximation)|0": {
+      "n": 1,
+      "up": 0,
+      "hits": 1
+    },
+    "opening|5m|bullish abandoned baby|1": {
+      "n": 10,
+      "up": 6,
+      "hits": 6
+    },
+    "12min-left|5m|bullish abandoned baby|1": {
+      "n": 10,
+      "up": 6,
+      "hits": 6
+    },
+    "opening|5m|gartley harmonic (ratio approximation)|0": {
+      "n": 49,
+      "up": 27,
+      "hits": 22
+    },
+    "12min-left|5m|gartley harmonic (ratio approximation)|0": {
+      "n": 49,
+      "up": 27,
+      "hits": 22
+    },
+    "opening|15m|bearish pennant (price-only)|0": {
+      "n": 10,
+      "up": 6,
+      "hits": 4
+    },
+    "12min-left|15m|bearish pennant (price-only)|0": {
+      "n": 10,
+      "up": 6,
+      "hits": 4
+    },
+    "12min-left|1m|bat harmonic (ratio approximation)|0": {
+      "n": 5,
+      "up": 1,
+      "hits": 4
+    },
+    "opening|5m|bearish flag (price-only)|0": {
+      "n": 9,
+      "up": 4,
+      "hits": 5
+    },
+    "12min-left|5m|bearish flag (price-only)|0": {
+      "n": 9,
+      "up": 4,
+      "hits": 5
+    },
+    "12min-left|1m|gartley harmonic (ratio approximation)|1": {
+      "n": 13,
+      "up": 9,
+      "hits": 9
+    },
+    "opening|1m|inside bar false breakout|1": {
+      "n": 8,
+      "up": 4,
+      "hits": 4
+    },
+    "opening|15m|bat harmonic (ratio approximation)|1": {
+      "n": 7,
+      "up": 3,
+      "hits": 3
+    },
+    "12min-left|15m|bat harmonic (ratio approximation)|1": {
+      "n": 7,
+      "up": 3,
+      "hits": 3
+    },
+    "12min-left|1m|bullish kicker|1": {
+      "n": 1,
+      "up": 1,
+      "hits": 1
+    },
+    "opening|1m|bullish pennant (price-only)|1": {
+      "n": 13,
+      "up": 6,
+      "hits": 6
+    },
+    "opening|5m|bullish flag (price-only)|1": {
+      "n": 8,
+      "up": 3,
+      "hits": 3
+    },
+    "opening|5m|high-and-tight flag (price-only)|1": {
+      "n": 1,
+      "up": 0,
+      "hits": 0
+    },
+    "12min-left|5m|bullish flag (price-only)|1": {
+      "n": 8,
+      "up": 3,
+      "hits": 3
+    },
+    "12min-left|5m|high-and-tight flag (price-only)|1": {
+      "n": 1,
+      "up": 0,
+      "hits": 0
+    },
+    "12min-left|1m|bat harmonic (ratio approximation)|1": {
+      "n": 8,
+      "up": 6,
+      "hits": 6
+    },
+    "opening|1m|bearish kicker|0": {
+      "n": 1,
+      "up": 1,
+      "hits": 0
+    },
+    "opening|15m|gartley harmonic (ratio approximation)|0": {
+      "n": 43,
+      "up": 25,
+      "hits": 18
+    },
+    "12min-left|15m|gartley harmonic (ratio approximation)|0": {
+      "n": 43,
+      "up": 25,
+      "hits": 18
+    },
+    "opening|1m|bat harmonic (ratio approximation)|0": {
+      "n": 9,
+      "up": 8,
+      "hits": 1
+    },
+    "opening|15m|crab harmonic (ratio approximation)|1": {
+      "n": 7,
+      "up": 6,
+      "hits": 6
+    },
+    "12min-left|15m|crab harmonic (ratio approximation)|1": {
+      "n": 7,
+      "up": 6,
+      "hits": 6
+    },
+    "opening|5m|bat harmonic (ratio approximation)|1": {
+      "n": 2,
+      "up": 0,
+      "hits": 0
+    },
+    "12min-left|5m|bat harmonic (ratio approximation)|1": {
+      "n": 2,
+      "up": 0,
+      "hits": 0
+    },
+    "opening|5m|bullish pennant (price-only)|1": {
+      "n": 5,
+      "up": 3,
+      "hits": 3
+    },
+    "12min-left|5m|bullish pennant (price-only)|1": {
+      "n": 5,
+      "up": 3,
+      "hits": 3
+    },
+    "12min-left|1m|crab harmonic (ratio approximation)|1": {
+      "n": 2,
+      "up": 1,
+      "hits": 1
+    },
+    "opening|1m|crab harmonic (ratio approximation)|1": {
+      "n": 2,
+      "up": 1,
+      "hits": 1
+    },
+    "12min-left|1m|crab harmonic (ratio approximation)|0": {
+      "n": 1,
+      "up": 0,
+      "hits": 1
+    },
+    "opening|5m|crab harmonic (ratio approximation)|1": {
+      "n": 3,
+      "up": 0,
+      "hits": 0
+    },
+    "12min-left|5m|crab harmonic (ratio approximation)|1": {
+      "n": 3,
+      "up": 0,
+      "hits": 0
+    },
+    "opening|15m|crab harmonic (ratio approximation)|0": {
+      "n": 4,
+      "up": 2,
+      "hits": 2
+    },
+    "12min-left|15m|crab harmonic (ratio approximation)|0": {
+      "n": 4,
+      "up": 2,
+      "hits": 2
+    }
+  }
+}

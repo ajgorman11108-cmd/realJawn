@@ -1,0 +1,11 @@
+'use strict';
+const assert=require('node:assert/strict'),{currentMarket}=require('./poly-site');
+const t=Date.parse('2026-12-06T23:59:59Z'),m=currentMarket(t);
+assert.equal(m.url,'https://polymarket.us/event/btc-updown-15m-2026-12-06-2345z');
+assert.equal(m.verified,false);
+assert.equal(currentMarket(t,{...m,slug:'cpc-'+m.slug}).verified,true);
+assert.equal(currentMarket(t,{...m,slug:'https://evil.invalid/'}).verified,false);
+assert.equal(currentMarket(t+1000,m).url,'https://polymarket.us/event/btc-updown-15m-2026-12-07-0000z');
+assert.equal(currentMarket(t+1000,m).verified,false);
+assert.equal(currentMarket(NaN),null);
+console.log('PASS official US website URL, gateway slug match, UTC rollover, invalid market isolation');

@@ -1,0 +1,17 @@
+'use strict';
+const A=require('node:assert/strict'),F=require('./fusion47'),S=require('./scalp');
+const start=Date.parse('2026-12-04T15:00:00Z'),now=start+179000,m={slug:'test',start,end:start+900000,target:90000},d={market:m,rows:[]};
+const f={preds:{adaptive:.5,legacyAdaptive:.5},direction:1,v5:{p:.5,spot:90000},patternEvidence:{score:.5}};
+const frame=(patterns=[],candleSignals=[])=>({tf:'1m',asOf:now-1000,patterns,candleSignals,indicators:[]});
+const scan={frames:[frame([], [{name:'Hammer',side:1}])]},cf={at:now,frames:[{tf:'1m',asOf:now-1000,regime:'RANGE'}],higher:[],candidates:[{name:'Bullish engulfing',tf:'1m',side:1,eligible:true,conflict:[]}]};
+const q=F.candidate(d,f,scan,cf,{},now,F.state());A.equal(q.side,1);A.ok(q.score>.5);A.ok(q.weights.patterns>0);A.equal(q.patternDetails.length,2);A.ok(q.patternDetails.every(x=>x.used));A.ok(q.patternDetails.some(x=>x.source==='Bible key-level setup'));
+const down=F.candidate(d,f,{frames:[frame([], [{name:'Gravestone doji',side:0}])]},null,{},now,F.state());A.equal(down.side,0);A.ok(down.score<.5);
+const dup=F.patterns({frames:[frame([{name:'Hammer',side:1}], [{name:'Hammer',side:1},{name:'Dragonfly doji',side:1}])]},null,now);A.equal(dup.details.length,2);A.equal(dup.score,.85);
+const conflict=F.patterns({frames:[frame([{name:'Hammer',side:1}], [{name:'Gravestone doji',side:0}])]},null,now);A.equal(conflict.score,.5);A.ok(conflict.details.every(x=>!x.used));
+A.equal(F.patterns({frames:[{...frame([{name:'Hammer',side:1}]),asOf:now-999999}]},null,now).score,null);
+const blocked=F.patterns(scan,{...cf,candidates:[{...cf.candidates[0],conflict:['1h']}]},now);A.equal(blocked.blocked.length,1);A.equal(blocked.details.length,1);
+A.equal(F.flowVote({coin:{p:1},cvd30:1,imbalance:-.4,tradeCount:3}),null);A.ok(F.flowVote({coin:{p:1},cvd30:1,imbalance:.4,tradeCount:3})>.5);
+const sf=F.scalpForecast({...f,patternEvidence:{score:.6}},scan,cf,{},now);A.ok(sf.patternEvidence.score>.5);A.equal(sf.preds.adaptive,f.preds.adaptive);A.equal(F.scalpForecast({...f,patternEvidence:{score:.4}},scan,cf,{},now).patternEvidence.score,.5);
+const state=F.state();A.ok(F.observe(state,m,q));A.equal(F.report(state).summaries.entry.pending,1);A.equal(F.resolve(state,{windows:{test:{end:m.end,outcome:1}}},m.end-1),false);A.ok(F.resolve(state,{windows:{test:{end:m.end,outcome:1}}},m.end));A.equal(F.report(state).summaries.entry.hits,1);A.equal(F.report(state).summaries.entry.paired,1);A.equal(F.report(state).summaries.entry.fusionHits,1);
+const prior=F.state();for(let i=0;i<30;i++)prior.windows['future'+i]={slug:'future'+i,end:m.end+1,resolvedAt:now-1,session:q.session,outcome:1,slots:{[q.slot]:q}};A.equal(F.candidate(d,f,scan,cf,{},now,prior).priorN,0);
+console.log('PASS: active directional candle and Bible evidence, opposite signals, overlap deduplication, stale data, short-horizon isolation, official settlement, paired scoring, no future leakage.');

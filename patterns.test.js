@@ -1,0 +1,10 @@
+'use strict';
+const assert=require('node:assert/strict'),P=require('./patterns');
+const t=1700000040000,sec=t/1000;
+const rows=Array.from({length:60},(_,i)=>{const o=60000+i*10;return [sec+(i-60)*60,o-3,o+13,o,o+10,10];});
+let a=P.scan(rows,t);assert(a.frames[0].patterns.some(p=>p.name==='Higher highs / higher lows'));assert(a.frames[0].patterns.some(p=>p.name==='Three white soldiers'));assert(P.completed([...rows,[sec,1,999999,2,3,1]],t).length===60);assert.equal(P.aggregate(rows,5,t).every(r=>r[0]%300===0),true);assert.equal(P.scan(rows,t+100000).frames.length,0);
+const k={slug:'a',start:t-180000,end:t+720000};const s=P.state();assert(P.observe(s,k,a,t));assert.equal(s.windows.a.entry.at,t);P.observe(s,k,a,t+10000);assert.equal(s.windows.a.entry.at,t);assert.equal(s.windows.a.events.length,1);assert(!P.resolve(s,'a',1,t));assert(P.resolve(s,'a',1,k.end));assert.equal(P.report(s).scored,1);assert(P.report(s).patterns.some(x=>x.correct===1&&x.n===1));
+const b={...k,slug:'b'};P.observe(s,b,a,t+31000);assert.equal(s.windows.b.entry,null);assert(s.windows.b.entryMissed);P.resolve(s,'b',0,k.end);assert.equal(P.report(s).missing,1);
+const incomplete={...k,slug:'c'};assert(P.observe(s,incomplete,{frames:[]},t));assert.equal(s.windows.c.entry,null);
+const bearish=rows.map(r=>[r[0],120000-r[2],120000-r[1],120000-r[3],120000-r[4],r[5]]);assert(P.scan(bearish,t).frames[0].patterns.some(p=>p.name==='Three black crows'));
+console.log('PASS: pattern detection, candle cutoff, aggregation, checkpoint lock, settlement, missing coverage, deduplication.');
